@@ -1,0 +1,16 @@
+{
+  "provider": "bedrock",
+  "region": "us-east-1",
+  "modelId": "anthropic.claude-3-5-sonnet-20240620-v1:0",
+  "fallbackModelId": "amazon.nova-lite-v1:0",
+  "inferenceConfig": {
+    "maxTokens": 2048,
+    "temperature": 0.4,
+    "topP": 0.9
+  },
+  "guardrails": {
+    "maxRequestsPerMinute": 20,
+    "enableBudgetAlert": true,
+    "monthlyBudgetUsd": 10
+  }
+}

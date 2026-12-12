@@ -1,0 +1,3640 @@
+[
+  {
+    "id": "d1e6f733-71fa-4f6c-8907-fb8dc030431f",
+    "userId": "learner-5cf4b51d-ade3-4954-b0e4-393c77dbdabb",
+    "title": "Google Maps",
+    "topic": "Google Maps",
+    "subject": "General",
+    "difficulty": "Advanced",
+    "summary": "Google Maps is a pivotal concept in General. This advanced-level mind map organizes Google Maps into clear pillars covering core principles, structural components, real-world applications, and critical analysis.",
+    "nodes": [
+      {
+        "data": {
+          "collapsed": false,
+          "color": "#8B5CF6",
+          "difficulty": "Advanced",
+          "example": "Explore the surrounding branches to dive into every dimension of Google Maps.",
+          "explanation": "Google Maps is a pivotal concept in General. This advanced-level mind map organizes Google Maps into clear pillars covering core principles, structural components, real-world applications, and critical analysis.",
+          "glow": "rgba(139, 92, 246, 0.45)",
+          "keyPoint": "Central topic for General (Advanced level).",
+          "label": "Google Maps",
+          "level": 0,
+          "parentId": null,
+          "subject": "General",
+          "summary": "Google Maps is a pivotal concept in General. This advanced-level mind map organizes Google Maps into clear pillars covering core principles, structural components, real-world applications, and critical analysis."
+        },
+        "id": "root",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "mindMapNode"
+      },
+      {
+        "data": {
+          "branchIndex": 0,
+          "collapsed": false,
+          "color": "#8B5CF6",
+          "example": "Click any sub-node under 'Core Concepts & Definitions' for worked examples.",
+          "explanation": "Essential vocabulary, mental models, and building blocks behind Google Maps.",
+          "glow": "rgba(139, 92, 246, 0.35)",
+          "keyPoint": "Essential vocabulary, mental models, and building blocks behind Google Maps.",
+          "label": "Core Concepts & Definitions",
+          "level": 1,
+          "parentId": "root",
+          "summary": "Essential vocabulary, mental models, and building blocks behind Google Maps."
+        },
+        "id": "branch-1",
+        "position": {
+          "x": 0,
+          "y": -340
+        },
+        "type": "mindMapNode"
+      },
+      {
+        "data": {
+          "branchIndex": 0,
+          "collapsed": false,
+          "color": "#8B5CF6",
+          "example": "Creating a concise glossary mapping primary terms in Google Maps to concrete mental models.",
+          "explanation": "Defines the fundamental terms and abstractions needed to reason accurately about Google Maps within General (formal mechanisms, edge cases, and system-level tradeoffs).",
+          "glow": "rgba(139, 92, 246, 0.35)",
+          "keyPoint": "Precise definitions prevent ambiguity when solving General problems.",
+          "label": "Key Terminology in Google Maps",
+          "level": 2,
+          "parentId": "branch-1",
+          "summary": "Defines the fundamental terms and abstractions needed to reason accurately about Google Maps within General (formal mechanisms, edge cases, and system-level tradeoffs)."
+        },
+        "id": "branch-1-leaf-1",
+        "position": {
+          "x": -232,
+          "y": -575
+        },
+        "type": "mindMapNode"
+      },
+      {
+        "data": {
+          "branchIndex": 0,
+          "collapsed": false,
+          "color": "#8B5CF6",
+          "example": "Tracing a step-by-step input-to-output walkthrough of Google Maps in practice.",
+          "explanation": "Explains the underlying cause-and-effect rules that govern how Google Maps operates.",
+          "glow": "rgba(139, 92, 246, 0.35)",
+          "keyPoint": "Mastering first principles lets you derive details instead of memorizing them.",
+          "label": "First Principles & Mechanism",
+          "level": 2,
+          "parentId": "branch-1",
+          "summary": "Explains the underlying cause-and-effect rules that govern how Google Maps operates."
+        },
+        "id": "branch-1-leaf-2",
+        "position": {
+          "x": 0,
+          "y": -670
+        },
+        "type": "mindMapNode"
+      },
+      {
+        "data": {
+          "branchIndex": 0,
+          "collapsed": false,
+          "color": "#8B5CF6",
+          "example": "Comparing legacy methods against modern Google Maps frameworks in General.",
+          "explanation": "Shows what problem Google Maps emerged to solve and how prior approaches fell short.",
+          "glow": "rgba(139, 92, 246, 0.35)",
+          "keyPoint": "Understanding why a concept exists clarifies when to apply it.",
+          "label": "Historical Context & Motivation",
+          "level": 2,
+          "parentId": "branch-1",
+          "summary": "Shows what problem Google Maps emerged to solve and how prior approaches fell short."
+        },
+        "id": "branch-1-leaf-3",
+        "position": {
+          "x": 232,
+          "y": -575
+        },
+        "type": "mindMapNode"
+      },
+      {
+        "data": {
+          "branchIndex": 1,
+          "collapsed": false,
+          "color": "#06B6D4",
+          "example": "Click any sub-node under 'Structure & Components' for worked examples.",
+          "explanation": "The interconnected parts that make up Google Maps and how they interact.",
+          "glow": "rgba(6, 182, 212, 0.35)",
+          "keyPoint": "The interconnected parts that make up Google Maps and how they interact.",
+          "label": "Structure & Components",
+          "level": 1,
+          "parentId": "root",
+          "summary": "The interconnected parts that make up Google Maps and how they interact."
+        },
+        "id": "branch-2",
+        "position": {
+          "x": 409,
+          "y": -105
+        },
+        "type": "mindMapNode"
+      },
+      {
+        "data": {
+          "branchIndex": 1,
+          "collapsed": false,
+          "color": "#06B6D4",
+          "example": "Diagramming the core stages or layers of a standard Google Maps workflow.",
+          "explanation": "Breaks Google Maps into distinct functional subsystems or theoretical pillars.",
+          "glow": "rgba(6, 182, 212, 0.35)",
+          "keyPoint": "Decomposing complex topics reduces cognitive load during revision.",
+          "label": "Primary Building Blocks",
+          "level": 2,
+          "parentId": "branch-2",
+          "summary": "Breaks Google Maps into distinct functional subsystems or theoretical pillars."
+        },
+        "id": "branch-2-leaf-1",
+        "position": {
+          "x": 560,
+          "y": -398
+        },
+        "type": "mindMapNode"
+      },
+      {
+        "data": {
+          "branchIndex": 1,
+          "collapsed": false,
+          "color": "#06B6D4",
+          "example": "Analyzing feedback loops and bottlenecks within Google Maps.",
+          "explanation": "Highlights how changes in one component of Google Maps propagate across the whole system.",
+          "glow": "rgba(6, 182, 212, 0.35)",
+          "keyPoint": "Exam questions frequently test interactions between components.",
+          "label": "Relationships & Dependencies",
+          "level": 2,
+          "parentId": "branch-2",
+          "summary": "Highlights how changes in one component of Google Maps propagate across the whole system."
+        },
+        "id": "branch-2-leaf-2",
+        "position": {
+          "x": 723,
+          "y": -207
+        },
+        "type": "mindMapNode"
+      },
+      {
+        "data": {
+          "branchIndex": 1,
+          "collapsed": false,
+          "color": "#06B6D4",
+          "example": "Testing edge cases where standard Google Maps assumptions break down.",
+          "explanation": "Identifies boundaries, invariants, and assumptions where Google Maps holds true.",
+          "glow": "rgba(6, 182, 212, 0.35)",
+          "keyPoint": "Knowing limits prevents misapplying models out of context.",
+          "label": "Governing Rules & Constraints",
+          "level": 2,
+          "parentId": "branch-2",
+          "summary": "Identifies boundaries, invariants, and assumptions where Google Maps holds true."
+        },
+        "id": "branch-2-leaf-3",
+        "position": {
+          "x": 704,
+          "y": 43
+        },
+        "type": "mindMapNode"
+      },
+      {
+        "data": {
+          "branchIndex": 2,
+          "collapsed": false,
+          "color": "#D946EF",
+          "example": "Click any sub-node under 'Real-World Applications' for worked examples.",
+          "explanation": "Where Google Maps creates measurable impact across General and industry.",
+          "glow": "rgba(217, 70, 239, 0.35)",
+          "keyPoint": "Where Google Maps creates measurable impact across General and industry.",
+          "label": "Real-World Applications",
+          "level": 1,
+          "parentId": "root",
+          "summary": "Where Google Maps creates measurable impact across General and industry."
+        },
+        "id": "branch-3",
+        "position": {
+          "x": 253,
+          "y": 275
+        },
+        "type": "mindMapNode"
+      },
+      {
+        "data": {
+          "branchIndex": 2,
+          "collapsed": false,
+          "color": "#D946EF",
+          "example": "Applying Google Maps techniques to solve a benchmark General problem.",
+          "explanation": "Walks through a realistic scenario applying Google Maps from problem statement to solution.",
+          "glow": "rgba(217, 70, 239, 0.35)",
+          "keyPoint": "Worked examples bridge abstract theory and exam execution.",
+          "label": "Case Study & Worked Example",
+          "level": 2,
+          "parentId": "branch-3",
+          "summary": "Walks through a realistic scenario applying Google Maps from problem statement to solution."
+        },
+        "id": "branch-3-leaf-1",
+        "position": {
+          "x": 540,
+          "y": 438
+        },
+        "type": "mindMapNode"
+      },
+      {
+        "data": {
+          "branchIndex": 2,
+          "collapsed": false,
+          "color": "#D946EF",
+          "example": "How practitioners measure and validate outcomes when using Google Maps.",
+          "explanation": "Connects Google Maps to contemporary methods, experiments, or engineering workflows.",
+          "glow": "rgba(217, 70, 239, 0.35)",
+          "keyPoint": "Practical context reinforces long-term memory retention.",
+          "label": "Modern Tools & Practice",
+          "level": 2,
+          "parentId": "branch-3",
+          "summary": "Connects Google Maps to contemporary methods, experiments, or engineering workflows."
+        },
+        "id": "branch-3-leaf-2",
+        "position": {
+          "x": 320,
+          "y": 598
+        },
+        "type": "mindMapNode"
+      },
+      {
+        "data": {
+          "branchIndex": 3,
+          "collapsed": false,
+          "color": "#10B981",
+          "example": "Click any sub-node under 'Analysis, Pitfalls & Mastery' for worked examples.",
+          "explanation": "Common misconceptions, comparative tradeoffs, and exam-ready synthesis for Google Maps.",
+          "glow": "rgba(16, 185, 129, 0.35)",
+          "keyPoint": "Common misconceptions, comparative tradeoffs, and exam-ready synthesis for Google Maps.",
+          "label": "Analysis, Pitfalls & Mastery",
+          "level": 1,
+          "parentId": "root",
+          "summary": "Common misconceptions, comparative tradeoffs, and exam-ready synthesis for Google Maps."
+        },
+        "id": "branch-4",
+        "position": {
+          "x": -253,
+          "y": 275
+        },
+        "type": "mindMapNode"
+      },
+      {
+        "data": {
+          "branchIndex": 3,
+          "collapsed": false,
+          "color": "#10B981",
+          "example": "Distinguishing closely related concepts in Google Maps that look similar on surface inspection.",
+          "explanation": "Clarifies subtle traps students often encounter when first learning Google Maps.",
+          "glow": "rgba(16, 185, 129, 0.35)",
+          "keyPoint": "Spotting traps early boosts accuracy under timed exam conditions.",
+          "label": "Common Misconceptions",
+          "level": 2,
+          "parentId": "branch-4",
+          "summary": "Clarifies subtle traps students often encounter when first learning Google Maps."
+        },
+        "id": "branch-4-leaf-1",
+        "position": {
+          "x": -203,
+          "y": 601
+        },
+        "type": "mindMapNode"
+      },
+      {
+        "data": {
+          "branchIndex": 3,
+          "collapsed": false,
+          "color": "#10B981",
+          "example": "Building a comparison matrix contrasting Google Maps against competing General models.",
+          "explanation": "Evaluates strengths, limitations, and alternative approaches to Google Maps.",
+          "glow": "rgba(16, 185, 129, 0.35)",
+          "keyPoint": "Critical comparison demonstrates mastery at the Advanced level.",
+          "label": "Tradeoffs & Comparisons",
+          "level": 2,
+          "parentId": "branch-4",
+          "summary": "Evaluates strengths, limitations, and alternative approaches to Google Maps."
+        },
+        "id": "branch-4-leaf-2",
+        "position": {
+          "x": -447,
+          "y": 542
+        },
+        "type": "mindMapNode"
+      },
+      {
+        "data": {
+          "branchIndex": 3,
+          "collapsed": false,
+          "color": "#10B981",
+          "example": "Mapping prerequisite concepts leading into Google Maps and advanced extensions beyond it.",
+          "explanation": "Links Google Maps to advanced follow-on themes in General for continuous learning.",
+          "glow": "rgba(16, 185, 129, 0.35)",
+          "keyPoint": "Connect new knowledge to existing mental maps for durable recall.",
+          "label": "Synthesis & Next Topics",
+          "level": 2,
+          "parentId": "branch-4",
+          "summary": "Links Google Maps to advanced follow-on themes in General for continuous learning."
+        },
+        "id": "branch-4-leaf-3",
+        "position": {
+          "x": -579,
+          "y": 328
+        },
+        "type": "mindMapNode"
+      },
+      {
+        "data": {
+          "branchIndex": 4,
+          "collapsed": false,
+          "color": "#F59E0B",
+          "example": "Click any sub-node under 'Theoretical Extensions & Research' for worked examples.",
+          "explanation": "Frontier questions, formal proofs, and optimization challenges in Google Maps.",
+          "glow": "rgba(245, 158, 11, 0.35)",
+          "keyPoint": "Frontier questions, formal proofs, and optimization challenges in Google Maps.",
+          "label": "Theoretical Extensions & Research",
+          "level": 1,
+          "parentId": "root",
+          "summary": "Frontier questions, formal proofs, and optimization challenges in Google Maps."
+        },
+        "id": "branch-5",
+        "position": {
+          "x": -409,
+          "y": -105
+        },
+        "type": "mindMapNode"
+      },
+      {
+        "data": {
+          "branchIndex": 4,
+          "collapsed": false,
+          "color": "#F59E0B",
+          "example": "Deriving boundary behavior under extreme parameters in Google Maps.",
+          "explanation": "Examines rigorous mathematical or theoretical formulations underpinning Google Maps.",
+          "glow": "rgba(245, 158, 11, 0.35)",
+          "keyPoint": "Formal rigor exposes hidden assumptions.",
+          "label": "Formal Models & Edge Cases",
+          "level": 2,
+          "parentId": "branch-5",
+          "summary": "Examines rigorous mathematical or theoretical formulations underpinning Google Maps."
+        },
+        "id": "branch-5-leaf-1",
+        "position": {
+          "x": -737,
+          "y": -68
+        },
+        "type": "mindMapNode"
+      },
+      {
+        "data": {
+          "branchIndex": 4,
+          "collapsed": false,
+          "color": "#F59E0B",
+          "example": "Recent breakthroughs extending Google Maps capabilities in General.",
+          "explanation": "Explores active research debates and emerging paradigms transforming Google Maps.",
+          "glow": "rgba(245, 158, 11, 0.35)",
+          "keyPoint": "Connects textbook mastery to cutting-edge inquiry.",
+          "label": "Open Problems & Frontiers",
+          "level": 2,
+          "parentId": "branch-5",
+          "summary": "Explores active research debates and emerging paradigms transforming Google Maps."
+        },
+        "id": "branch-5-leaf-2",
+        "position": {
+          "x": -653,
+          "y": -327
+        },
+        "type": "mindMapNode"
+      }
+    ],
+    "edges": [
+      {
+        "animated": false,
+        "data": {
+          "color": "#8B5CF6"
+        },
+        "id": "e-root-branch-1",
+        "source": "root",
+        "style": {
+          "stroke": "#8B5CF6",
+          "strokeWidth": 2.4
+        },
+        "target": "branch-1",
+        "type": "smoothstep"
+      },
+      {
+        "animated": false,
+        "data": {
+          "color": "#8B5CF6"
+        },
+        "id": "e-branch-1-branch-1-leaf-1",
+        "source": "branch-1",
+        "style": {
+          "stroke": "#8B5CF6",
+          "strokeOpacity": 0.78,
+          "strokeWidth": 1.75
+        },
+        "target": "branch-1-leaf-1",
+        "type": "smoothstep"
+      },
+      {
+        "animated": false,
+        "data": {
+          "color": "#8B5CF6"
+        },
+        "id": "e-branch-1-branch-1-leaf-2",
+        "source": "branch-1",
+        "style": {
+          "stroke": "#8B5CF6",
+          "strokeOpacity": 0.78,
+          "strokeWidth": 1.75
+        },
+        "target": "branch-1-leaf-2",
+        "type": "smoothstep"
+      },
+      {
+        "animated": false,
+        "data": {
+          "color": "#8B5CF6"
+        },
+        "id": "e-branch-1-branch-1-leaf-3",
+        "source": "branch-1",
+        "style": {
+          "stroke": "#8B5CF6",
+          "strokeOpacity": 0.78,
+          "strokeWidth": 1.75
+        },
+        "target": "branch-1-leaf-3",
+        "type": "smoothstep"
+      },
+      {
+        "animated": false,
+        "data": {
+          "color": "#06B6D4"
+        },
+        "id": "e-root-branch-2",
+        "source": "root",
+        "style": {
+          "stroke": "#06B6D4",
+          "strokeWidth": 2.4
+        },
+        "target": "branch-2",
+        "type": "smoothstep"
+      },
+      {
+        "animated": false,
+        "data": {
+          "color": "#06B6D4"
+        },
+        "id": "e-branch-2-branch-2-leaf-1",
+        "source": "branch-2",
+        "style": {
+          "stroke": "#06B6D4",
+          "strokeOpacity": 0.78,
+          "strokeWidth": 1.75
+        },
+        "target": "branch-2-leaf-1",
+        "type": "smoothstep"
+      },
+      {
+        "animated": false,
+        "data": {
+          "color": "#06B6D4"
+        },
+        "id": "e-branch-2-branch-2-leaf-2",
+        "source": "branch-2",
+        "style": {
+          "stroke": "#06B6D4",
+          "strokeOpacity": 0.78,
+          "strokeWidth": 1.75
+        },
+        "target": "branch-2-leaf-2",
+        "type": "smoothstep"
+      },
+      {
+        "animated": false,
+        "data": {
+          "color": "#06B6D4"
+        },
+        "id": "e-branch-2-branch-2-leaf-3",
+        "source": "branch-2",
+        "style": {
+          "stroke": "#06B6D4",
+          "strokeOpacity": 0.78,
+          "strokeWidth": 1.75
+        },
+        "target": "branch-2-leaf-3",
+        "type": "smoothstep"
+      },
+      {
+        "animated": false,
+        "data": {
+          "color": "#D946EF"
+        },
+        "id": "e-root-branch-3",
+        "source": "root",
+        "style": {
+          "stroke": "#D946EF",
+          "strokeWidth": 2.4
+        },
+        "target": "branch-3",
+        "type": "smoothstep"
+      },
+      {
+        "animated": false,
+        "data": {
+          "color": "#D946EF"
+        },
+        "id": "e-branch-3-branch-3-leaf-1",
+        "source": "branch-3",
+        "style": {
+          "stroke": "#D946EF",
+          "strokeOpacity": 0.78,
+          "strokeWidth": 1.75
+        },
+        "target": "branch-3-leaf-1",
+        "type": "smoothstep"
+      },
+      {
+        "animated": false,
+        "data": {
+          "color": "#D946EF"
+        },
+        "id": "e-branch-3-branch-3-leaf-2",
+        "source": "branch-3",
+        "style": {
+          "stroke": "#D946EF",
+          "strokeOpacity": 0.78,
+          "strokeWidth": 1.75
+        },
+        "target": "branch-3-leaf-2",
+        "type": "smoothstep"
+      },
+      {
+        "animated": false,
+        "data": {
+          "color": "#10B981"
+        },
+        "id": "e-root-branch-4",
+        "source": "root",
+        "style": {
+          "stroke": "#10B981",
+          "strokeWidth": 2.4
+        },
+        "target": "branch-4",
+        "type": "smoothstep"
+      },
+      {
+        "animated": false,
+        "data": {
+          "color": "#10B981"
+        },
+        "id": "e-branch-4-branch-4-leaf-1",
+        "source": "branch-4",
+        "style": {
+          "stroke": "#10B981",
+          "strokeOpacity": 0.78,
+          "strokeWidth": 1.75
+        },
+        "target": "branch-4-leaf-1",
+        "type": "smoothstep"
+      },
+      {
+        "animated": false,
+        "data": {
+          "color": "#10B981"
+        },
+        "id": "e-branch-4-branch-4-leaf-2",
+        "source": "branch-4",
+        "style": {
+          "stroke": "#10B981",
+          "strokeOpacity": 0.78,
+          "strokeWidth": 1.75
+        },
+        "target": "branch-4-leaf-2",
+        "type": "smoothstep"
+      },
+      {
+        "animated": false,
+        "data": {
+          "color": "#10B981"
+        },
+        "id": "e-branch-4-branch-4-leaf-3",
+        "source": "branch-4",
+        "style": {
+          "stroke": "#10B981",
+          "strokeOpacity": 0.78,
+          "strokeWidth": 1.75
+        },
+        "target": "branch-4-leaf-3",
+        "type": "smoothstep"
+      },
+      {
+        "animated": false,
+        "data": {
+          "color": "#F59E0B"
+        },
+        "id": "e-root-branch-5",
+        "source": "root",
+        "style": {
+          "stroke": "#F59E0B",
+          "strokeWidth": 2.4
+        },
+        "target": "branch-5",
+        "type": "smoothstep"
+      },
+      {
+        "animated": false,
+        "data": {
+          "color": "#F59E0B"
+        },
+        "id": "e-branch-5-branch-5-leaf-1",
+        "source": "branch-5",
+        "style": {
+          "stroke": "#F59E0B",
+          "strokeOpacity": 0.78,
+          "strokeWidth": 1.75
+        },
+        "target": "branch-5-leaf-1",
+        "type": "smoothstep"
+      },
+      {
+        "animated": false,
+        "data": {
+          "color": "#F59E0B"
+        },
+        "id": "e-branch-5-branch-5-leaf-2",
+        "source": "branch-5",
+        "style": {
+          "stroke": "#F59E0B",
+          "strokeOpacity": 0.78,
+          "strokeWidth": 1.75
+        },
+        "target": "branch-5-leaf-2",
+        "type": "smoothstep"
+      }
+    ],
+    "notes": {
+      "difficulty": "Advanced",
+      "overview": "Google Maps is a pivotal concept in General. This advanced-level mind map organizes Google Maps into clear pillars covering core principles, structural components, real-world applications, and critical analysis.",
+      "quickChecklist": [
+        "Can you explain Google Maps clearly in 60 seconds?",
+        "Can you trace how each main branch connects to the central idea?",
+        "Have you reviewed the highlighted key takeaways and worked examples?"
+      ],
+      "sections": [
+        {
+          "color": "#8B5CF6",
+          "id": "branch-1",
+          "overview": "Essential vocabulary, mental models, and building blocks behind Google Maps.",
+          "points": [
+            {
+              "detail": "Defines the fundamental terms and abstractions needed to reason accurately about Google Maps within General (formal mechanisms, edge cases, and system-level tradeoffs).",
+              "heading": "Key Terminology in Google Maps",
+              "id": "bfba7c31-e883-4afc-ad3f-29427ac42036",
+              "important": true,
+              "keyTakeaway": "Precise definitions prevent ambiguity when solving General problems."
+            },
+            {
+              "detail": "Explains the underlying cause-and-effect rules that govern how Google Maps operates.",
+              "heading": "First Principles & Mechanism",
+              "id": "8d83c74d-5379-49ed-af09-592aa1f55d8e",
+              "important": false,
+              "keyTakeaway": "Mastering first principles lets you derive details instead of memorizing them."
+            },
+            {
+              "detail": "Shows what problem Google Maps emerged to solve and how prior approaches fell short.",
+              "heading": "Historical Context & Motivation",
+              "id": "709aff17-710a-4af9-b1d3-96f9d42707ab",
+              "important": false,
+              "keyTakeaway": "Understanding why a concept exists clarifies when to apply it."
+            }
+          ],
+          "title": "Core Concepts & Definitions"
+        },
+        {
+          "color": "#06B6D4",
+          "id": "branch-2",
+          "overview": "The interconnected parts that make up Google Maps and how they interact.",
+          "points": [
+            {
+              "detail": "Breaks Google Maps into distinct functional subsystems or theoretical pillars.",
+              "heading": "Primary Building Blocks",
+              "id": "45fad308-54c8-473c-ba58-2e808861ab22",
+              "important": true,
+              "keyTakeaway": "Decomposing complex topics reduces cognitive load during revision."
+            },
+            {
+              "detail": "Highlights how changes in one component of Google Maps propagate across the whole system.",
+              "heading": "Relationships & Dependencies",
+              "id": "68967f50-dce3-4779-9c7c-44c32d0f25cb",
+              "important": false,
+              "keyTakeaway": "Exam questions frequently test interactions between components."
+            },
+            {
+              "detail": "Identifies boundaries, invariants, and assumptions where Google Maps holds true.",
+              "heading": "Governing Rules & Constraints",
+              "id": "3d992d7e-9879-4817-a3aa-4f4f1b01427d",
+              "important": false,
+              "keyTakeaway": "Knowing limits prevents misapplying models out of context."
+            }
+          ],
+          "title": "Structure & Components"
+        },
+        {
+          "color": "#D946EF",
+          "id": "branch-3",
+          "overview": "Where Google Maps creates measurable impact across General and industry.",
+          "points": [
+            {
+              "detail": "Walks through a realistic scenario applying Google Maps from problem statement to solution.",
+              "heading": "Case Study & Worked Example",
+              "id": "eef36fce-d62d-43a5-a6c3-a9d4c3a9acbf",
+              "important": true,
+              "keyTakeaway": "Worked examples bridge abstract theory and exam execution."
+            },
+            {
+              "detail": "Connects Google Maps to contemporary methods, experiments, or engineering workflows.",
+              "heading": "Modern Tools & Practice",
+              "id": "4d211c21-de1c-414d-b180-50e1e612a605",
+              "important": false,
+              "keyTakeaway": "Practical context reinforces long-term memory retention."
+            }
+          ],
+          "title": "Real-World Applications"
+        },
+        {
+          "color": "#10B981",
+          "id": "branch-4",
+          "overview": "Common misconceptions, comparative tradeoffs, and exam-ready synthesis for Google Maps.",
+          "points": [
+            {
+              "detail": "Clarifies subtle traps students often encounter when first learning Google Maps.",
+              "heading": "Common Misconceptions",
+              "id": "be3ec19b-a9be-4b5a-8bab-321381347eff",
+              "important": true,
+              "keyTakeaway": "Spotting traps early boosts accuracy under timed exam conditions."
+            },
+            {
+              "detail": "Evaluates strengths, limitations, and alternative approaches to Google Maps.",
+              "heading": "Tradeoffs & Comparisons",
+              "id": "221d8ddb-c256-4550-865b-334177b8ee53",
+              "important": false,
+              "keyTakeaway": "Critical comparison demonstrates mastery at the Advanced level."
+            },
+            {
+              "detail": "Links Google Maps to advanced follow-on themes in General for continuous learning.",
+              "heading": "Synthesis & Next Topics",
+              "id": "e4117f7e-1ede-4619-a8ea-511c7c9837fe",
+              "important": false,
+              "keyTakeaway": "Connect new knowledge to existing mental maps for durable recall."
+            }
+          ],
+          "title": "Analysis, Pitfalls & Mastery"
+        },
+        {
+          "color": "#F59E0B",
+          "id": "branch-5",
+          "overview": "Frontier questions, formal proofs, and optimization challenges in Google Maps.",
+          "points": [
+            {
+              "detail": "Examines rigorous mathematical or theoretical formulations underpinning Google Maps.",
+              "heading": "Formal Models & Edge Cases",
+              "id": "57d38a0a-665e-44a7-8ef5-58526aebad38",
+              "important": true,
+              "keyTakeaway": "Formal rigor exposes hidden assumptions."
+            },
+            {
+              "detail": "Explores active research debates and emerging paradigms transforming Google Maps.",
+              "heading": "Open Problems & Frontiers",
+              "id": "5774fa3e-90e3-4e46-ab05-e81f7a99042f",
+              "important": false,
+              "keyTakeaway": "Connects textbook mastery to cutting-edge inquiry."
+            }
+          ],
+          "title": "Theoretical Extensions & Research"
+        }
+      ],
+      "subject": "General",
+      "title": "Google Maps — Revision Notes",
+      "updatedAt": "2026-12-11T16:24:12.557669+00:00"
+    },
+    "provider": "mock",
+    "createdAt": "2026-12-11T16:24:12.592822+00:00",
+    "updatedAt": "2026-12-11T16:24:12.592822+00:00"
+  },
+  {
+    "id": "9b0bbd1d-f442-4c0f-b666-60215fa9e1fd",
+    "title": "Operating Systems",
+    "topic": "Operating Systems",
+    "subject": "Computer Science",
+    "difficulty": "Intermediate",
+    "summary": "An Operating System manages hardware resources, abstracts physical devices, schedules execution, and provides secure isolation for user applications.",
+    "nodes": [
+      {
+        "data": {
+          "collapsed": false,
+          "color": "#8B5CF6",
+          "difficulty": "Intermediate",
+          "example": "Explore the surrounding branches to dive into every dimension of Operating Systems.",
+          "explanation": "An Operating System manages hardware resources, abstracts physical devices, schedules execution, and provides secure isolation for user applications.",
+          "glow": "rgba(139, 92, 246, 0.45)",
+          "keyPoint": "Central topic for Computer Science (Intermediate level).",
+          "label": "Operating Systems",
+          "level": 0,
+          "parentId": null,
+          "subject": "Computer Science",
+          "summary": "An Operating System manages hardware resources, abstracts physical devices, schedules execution, and provides secure isolation for user applications."
+        },
+        "id": "root",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "mindMapNode"
+      },
+      {
+        "data": {
+          "branchIndex": 0,
+          "collapsed": false,
+          "color": "#8B5CF6",
+          "example": "Click any sub-node under 'Process & Thread Management' for worked examples.",
+          "explanation": "How the OS creates, schedules, and synchronizes concurrent units of execution.",
+          "glow": "rgba(139, 92, 246, 0.35)",
+          "keyPoint": "How the OS creates, schedules, and synchronizes concurrent units of execution.",
+          "label": "Process & Thread Management",
+          "level": 1,
+          "parentId": "root",
+          "summary": "How the OS creates, schedules, and synchronizes concurrent units of execution."
+        },
+        "id": "branch-1",
+        "position": {
+          "x": 0,
+          "y": -340
+        },
+        "type": "mindMapNode"
+      },
+      {
+        "data": {
+          "branchIndex": 0,
+          "collapsed": false,
+          "color": "#8B5CF6",
+          "example": "Context switching saves the current PCB state and loads the next runnable process.",
+          "explanation": "Kernel data structure tracking PID, CPU registers, memory maps, and open file descriptors.",
+          "glow": "rgba(139, 92, 246, 0.35)",
+          "keyPoint": "Processes have isolated virtual address spaces; threads share one.",
+          "label": "Process Control Block",
+          "level": 2,
+          "parentId": "branch-1",
+          "summary": "Kernel data structure tracking PID, CPU registers, memory maps, and open file descriptors."
+        },
+        "id": "branch-1-leaf-1",
+        "position": {
+          "x": -232,
+          "y": -575
+        },
+        "type": "mindMapNode"
+      },
+      {
+        "data": {
+          "branchIndex": 0,
+          "collapsed": false,
+          "color": "#8B5CF6",
+          "example": "Linux CFS uses a red-black tree ordered by virtual runtime for fairness.",
+          "explanation": "Algorithms like Round Robin, MLFQ, and CFS decide which ready task gets CPU cores.",
+          "glow": "rgba(139, 92, 246, 0.35)",
+          "keyPoint": "Balances throughput, turnaround time, and interactive responsiveness.",
+          "label": "CPU Scheduling",
+          "level": 2,
+          "parentId": "branch-1",
+          "summary": "Algorithms like Round Robin, MLFQ, and CFS decide which ready task gets CPU cores."
+        },
+        "id": "branch-1-leaf-2",
+        "position": {
+          "x": 0,
+          "y": -670
+        },
+        "type": "mindMapNode"
+      },
+      {
+        "data": {
+          "branchIndex": 0,
+          "collapsed": false,
+          "color": "#8B5CF6",
+          "example": "Ordering lock acquisitions globally prevents circular wait deadlocks.",
+          "explanation": "Mutexes, semaphores, and condition variables prevent race conditions on shared state.",
+          "glow": "rgba(139, 92, 246, 0.35)",
+          "keyPoint": "Deadlock requires mutual exclusion, hold-and-wait, no preemption, and circular wait.",
+          "label": "Synchronization & Deadlocks",
+          "level": 2,
+          "parentId": "branch-1",
+          "summary": "Mutexes, semaphores, and condition variables prevent race conditions on shared state."
+        },
+        "id": "branch-1-leaf-3",
+        "position": {
+          "x": 232,
+          "y": -575
+        },
+        "type": "mindMapNode"
+      },
+      {
+        "data": {
+          "branchIndex": 1,
+          "collapsed": false,
+          "color": "#06B6D4",
+          "example": "Click any sub-node under 'Memory Management' for worked examples.",
+          "explanation": "Virtualization of physical RAM to give each process safe, contiguous-looking memory.",
+          "glow": "rgba(6, 182, 212, 0.35)",
+          "keyPoint": "Virtualization of physical RAM to give each process safe, contiguous-looking memory.",
+          "label": "Memory Management",
+          "level": 1,
+          "parentId": "root",
+          "summary": "Virtualization of physical RAM to give each process safe, contiguous-looking memory."
+        },
+        "id": "branch-2",
+        "position": {
+          "x": 430,
+          "y": 0
+        },
+        "type": "mindMapNode"
+      },
+      {
+        "data": {
+          "branchIndex": 1,
+          "collapsed": false,
+          "color": "#06B6D4",
+          "example": "A 4 KB page size lets processes exceed physical RAM via swap space.",
+          "explanation": "Divides memory into fixed-size pages mapped to physical frames via page tables and the MMU.",
+          "glow": "rgba(6, 182, 212, 0.35)",
+          "keyPoint": "TLB caches recent virtual-to-physical translations in hardware.",
+          "label": "Virtual Memory & Paging",
+          "level": 2,
+          "parentId": "branch-2",
+          "summary": "Divides memory into fixed-size pages mapped to physical frames via page tables and the MMU."
+        },
+        "id": "branch-2-leaf-1",
+        "position": {
+          "x": 731,
+          "y": -136
+        },
+        "type": "mindMapNode"
+      },
+      {
+        "data": {
+          "branchIndex": 1,
+          "collapsed": false,
+          "color": "#06B6D4",
+          "example": "Thrashing occurs when working sets exceed available RAM, causing constant page faults.",
+          "explanation": "When RAM is full, policies like LRU or Clock evict cold pages to disk.",
+          "glow": "rgba(6, 182, 212, 0.35)",
+          "keyPoint": "Spatial and temporal locality determine hit rates.",
+          "label": "Page Replacement",
+          "level": 2,
+          "parentId": "branch-2",
+          "summary": "When RAM is full, policies like LRU or Clock evict cold pages to disk."
+        },
+        "id": "branch-2-leaf-2",
+        "position": {
+          "x": 731,
+          "y": 136
+        },
+        "type": "mindMapNode"
+      },
+      {
+        "data": {
+          "branchIndex": 2,
+          "collapsed": false,
+          "color": "#D946EF",
+          "example": "Click any sub-node under 'File Systems & Storage' for worked examples.",
+          "explanation": "Persistent hierarchical organization of data blocks across disks and SSDs.",
+          "glow": "rgba(217, 70, 239, 0.35)",
+          "keyPoint": "Persistent hierarchical organization of data blocks across disks and SSDs.",
+          "label": "File Systems & Storage",
+          "level": 1,
+          "parentId": "root",
+          "summary": "Persistent hierarchical organization of data blocks across disks and SSDs."
+        },
+        "id": "branch-3",
+        "position": {
+          "x": 0,
+          "y": 340
+        },
+        "type": "mindMapNode"
+      },
+      {
+        "data": {
+          "branchIndex": 2,
+          "collapsed": false,
+          "color": "#D946EF",
+          "example": "Hard links point multiple filenames to the exact same inode.",
+          "explanation": "Inodes store file metadata and block pointers while directories map names to inode numbers.",
+          "glow": "rgba(217, 70, 239, 0.35)",
+          "keyPoint": "Decouples human-readable names from physical disk layout.",
+          "label": "Inodes & Directories",
+          "level": 2,
+          "parentId": "branch-3",
+          "summary": "Inodes store file metadata and block pointers while directories map names to inode numbers."
+        },
+        "id": "branch-3-leaf-1",
+        "position": {
+          "x": 136,
+          "y": 641
+        },
+        "type": "mindMapNode"
+      },
+      {
+        "data": {
+          "branchIndex": 2,
+          "collapsed": false,
+          "color": "#D946EF",
+          "example": "ext4 replays its journal on boot after an unexpected power loss.",
+          "explanation": "Write-ahead logs record metadata changes before committing them so crashes leave consistent state.",
+          "glow": "rgba(217, 70, 239, 0.35)",
+          "keyPoint": "Prevents orphaned blocks and corrupted directory trees.",
+          "label": "Journaling & Crash Safety",
+          "level": 2,
+          "parentId": "branch-3",
+          "summary": "Write-ahead logs record metadata changes before committing them so crashes leave consistent state."
+        },
+        "id": "branch-3-leaf-2",
+        "position": {
+          "x": -136,
+          "y": 641
+        },
+        "type": "mindMapNode"
+      },
+      {
+        "data": {
+          "branchIndex": 3,
+          "collapsed": false,
+          "color": "#10B981",
+          "example": "Click any sub-node under 'Kernel & Security' for worked examples.",
+          "explanation": "Privilege separation between user space and hardware-controlling kernel space.",
+          "glow": "rgba(16, 185, 129, 0.35)",
+          "keyPoint": "Privilege separation between user space and hardware-controlling kernel space.",
+          "label": "Kernel & Security",
+          "level": 1,
+          "parentId": "root",
+          "summary": "Privilege separation between user space and hardware-controlling kernel space."
+        },
+        "id": "branch-4",
+        "position": {
+          "x": -430,
+          "y": 0
+        },
+        "type": "mindMapNode"
+      },
+      {
+        "data": {
+          "branchIndex": 3,
+          "collapsed": false,
+          "color": "#10B981",
+          "example": "read(), write(), fork(), and mmap() transition execution into kernel handlers.",
+          "explanation": "Controlled CPU mode switches (Ring 3 to Ring 0) allow apps to request I/O or memory safely.",
+          "glow": "rgba(16, 185, 129, 0.35)",
+          "keyPoint": "Applications cannot directly touch hardware or other processes' memory.",
+          "label": "System Calls & Traps",
+          "level": 2,
+          "parentId": "branch-4",
+          "summary": "Controlled CPU mode switches (Ring 3 to Ring 0) allow apps to request I/O or memory safely."
+        },
+        "id": "branch-4-leaf-1",
+        "position": {
+          "x": -731,
+          "y": 136
+        },
+        "type": "mindMapNode"
+      },
+      {
+        "data": {
+          "branchIndex": 3,
+          "collapsed": false,
+          "color": "#10B981",
+          "example": "Linux is monolithic with loadable modules; seL4 is a formally verified microkernel.",
+          "explanation": "Monolithic kernels run drivers in kernel space for speed; microkernels isolate them in user space.",
+          "glow": "rgba(16, 185, 129, 0.35)",
+          "keyPoint": "Trades raw IPC performance against fault isolation.",
+          "label": "Monolithic vs Microkernel",
+          "level": 2,
+          "parentId": "branch-4",
+          "summary": "Monolithic kernels run drivers in kernel space for speed; microkernels isolate them in user space."
+        },
+        "id": "branch-4-leaf-2",
+        "position": {
+          "x": -731,
+          "y": -136
+        },
+        "type": "mindMapNode"
+      }
+    ],
+    "edges": [
+      {
+        "animated": false,
+        "data": {
+          "color": "#8B5CF6"
+        },
+        "id": "e-root-branch-1",
+        "source": "root",
+        "style": {
+          "stroke": "#8B5CF6",
+          "strokeWidth": 2.4
+        },
+        "target": "branch-1",
+        "type": "smoothstep"
+      },
+      {
+        "animated": false,
+        "data": {
+          "color": "#8B5CF6"
+        },
+        "id": "e-branch-1-branch-1-leaf-1",
+        "source": "branch-1",
+        "style": {
+          "stroke": "#8B5CF6",
+          "strokeOpacity": 0.78,
+          "strokeWidth": 1.75
+        },
+        "target": "branch-1-leaf-1",
+        "type": "smoothstep"
+      },
+      {
+        "animated": false,
+        "data": {
+          "color": "#8B5CF6"
+        },
+        "id": "e-branch-1-branch-1-leaf-2",
+        "source": "branch-1",
+        "style": {
+          "stroke": "#8B5CF6",
+          "strokeOpacity": 0.78,
+          "strokeWidth": 1.75
+        },
+        "target": "branch-1-leaf-2",
+        "type": "smoothstep"
+      },
+      {
+        "animated": false,
+        "data": {
+          "color": "#8B5CF6"
+        },
+        "id": "e-branch-1-branch-1-leaf-3",
+        "source": "branch-1",
+        "style": {
+          "stroke": "#8B5CF6",
+          "strokeOpacity": 0.78,
+          "strokeWidth": 1.75
+        },
+        "target": "branch-1-leaf-3",
+        "type": "smoothstep"
+      },
+      {
+        "animated": false,
+        "data": {
+          "color": "#06B6D4"
+        },
+        "id": "e-root-branch-2",
+        "source": "root",
+        "style": {
+          "stroke": "#06B6D4",
+          "strokeWidth": 2.4
+        },
+        "target": "branch-2",
+        "type": "smoothstep"
+      },
+      {
+        "animated": false,
+        "data": {
+          "color": "#06B6D4"
+        },
+        "id": "e-branch-2-branch-2-leaf-1",
+        "source": "branch-2",
+        "style": {
+          "stroke": "#06B6D4",
+          "strokeOpacity": 0.78,
+          "strokeWidth": 1.75
+        },
+        "target": "branch-2-leaf-1",
+        "type": "smoothstep"
+      },
+      {
+        "animated": false,
+        "data": {
+          "color": "#06B6D4"
+        },
+        "id": "e-branch-2-branch-2-leaf-2",
+        "source": "branch-2",
+        "style": {
+          "stroke": "#06B6D4",
+          "strokeOpacity": 0.78,
+          "strokeWidth": 1.75
+        },
+        "target": "branch-2-leaf-2",
+        "type": "smoothstep"
+      },
+      {
+        "animated": false,
+        "data": {
+          "color": "#D946EF"
+        },
+        "id": "e-root-branch-3",
+        "source": "root",
+        "style": {
+          "stroke": "#D946EF",
+          "strokeWidth": 2.4
+        },
+        "target": "branch-3",
+        "type": "smoothstep"
+      },
+      {
+        "animated": false,
+        "data": {
+          "color": "#D946EF"
+        },
+        "id": "e-branch-3-branch-3-leaf-1",
+        "source": "branch-3",
+        "style": {
+          "stroke": "#D946EF",
+          "strokeOpacity": 0.78,
+          "strokeWidth": 1.75
+        },
+        "target": "branch-3-leaf-1",
+        "type": "smoothstep"
+      },
+      {
+        "animated": false,
+        "data": {
+          "color": "#D946EF"
+        },
+        "id": "e-branch-3-branch-3-leaf-2",
+        "source": "branch-3",
+        "style": {
+          "stroke": "#D946EF",
+          "strokeOpacity": 0.78,
+          "strokeWidth": 1.75
+        },
+        "target": "branch-3-leaf-2",
+        "type": "smoothstep"
+      },
+      {
+        "animated": false,
+        "data": {
+          "color": "#10B981"
+        },
+        "id": "e-root-branch-4",
+        "source": "root",
+        "style": {
+          "stroke": "#10B981",
+          "strokeWidth": 2.4
+        },
+        "target": "branch-4",
+        "type": "smoothstep"
+      },
+      {
+        "animated": false,
+        "data": {
+          "color": "#10B981"
+        },
+        "id": "e-branch-4-branch-4-leaf-1",
+        "source": "branch-4",
+        "style": {
+          "stroke": "#10B981",
+          "strokeOpacity": 0.78,
+          "strokeWidth": 1.75
+        },
+        "target": "branch-4-leaf-1",
+        "type": "smoothstep"
+      },
+      {
+        "animated": false,
+        "data": {
+          "color": "#10B981"
+        },
+        "id": "e-branch-4-branch-4-leaf-2",
+        "source": "branch-4",
+        "style": {
+          "stroke": "#10B981",
+          "strokeOpacity": 0.78,
+          "strokeWidth": 1.75
+        },
+        "target": "branch-4-leaf-2",
+        "type": "smoothstep"
+      }
+    ],
+    "notes": {
+      "difficulty": "Intermediate",
+      "overview": "An Operating System manages hardware resources, abstracts physical devices, schedules execution, and provides secure isolation for user applications.",
+      "quickChecklist": [
+        "Can you explain Operating Systems clearly in 60 seconds?",
+        "Can you trace how each main branch connects to the central idea?",
+        "Have you reviewed the highlighted key takeaways and worked examples?"
+      ],
+      "sections": [
+        {
+          "color": "#8B5CF6",
+          "id": "branch-1",
+          "overview": "How the OS creates, schedules, and synchronizes concurrent units of execution.",
+          "points": [
+            {
+              "detail": "Kernel data structure tracking PID, CPU registers, memory maps, and open file descriptors.",
+              "heading": "Process Control Block",
+              "id": "794c9c04-2fd3-4784-b82a-b92143c6bfd4",
+              "important": true,
+              "keyTakeaway": "Processes have isolated virtual address spaces; threads share one."
+            },
+            {
+              "detail": "Algorithms like Round Robin, MLFQ, and CFS decide which ready task gets CPU cores.",
+              "heading": "CPU Scheduling",
+              "id": "16467cfe-080d-48a1-a966-66b8f6ebe412",
+              "important": false,
+              "keyTakeaway": "Balances throughput, turnaround time, and interactive responsiveness."
+            },
+            {
+              "detail": "Mutexes, semaphores, and condition variables prevent race conditions on shared state.",
+              "heading": "Synchronization & Deadlocks",
+              "id": "2753ece5-966e-4f0b-a614-77cdf515b6d6",
+              "important": false,
+              "keyTakeaway": "Deadlock requires mutual exclusion, hold-and-wait, no preemption, and circular wait."
+            }
+          ],
+          "title": "Process & Thread Management"
+        },
+        {
+          "color": "#06B6D4",
+          "id": "branch-2",
+          "overview": "Virtualization of physical RAM to give each process safe, contiguous-looking memory.",
+          "points": [
+            {
+              "detail": "Divides memory into fixed-size pages mapped to physical frames via page tables and the MMU.",
+              "heading": "Virtual Memory & Paging",
+              "id": "b082d387-b56f-45fb-924f-73ea410cfc0e",
+              "important": true,
+              "keyTakeaway": "TLB caches recent virtual-to-physical translations in hardware."
+            },
+            {
+              "detail": "When RAM is full, policies like LRU or Clock evict cold pages to disk.",
+              "heading": "Page Replacement",
+              "id": "96760763-29af-4233-9704-2896795d6218",
+              "important": false,
+              "keyTakeaway": "Spatial and temporal locality determine hit rates."
+            }
+          ],
+          "title": "Memory Management"
+        },
+        {
+          "color": "#D946EF",
+          "id": "branch-3",
+          "overview": "Persistent hierarchical organization of data blocks across disks and SSDs.",
+          "points": [
+            {
+              "detail": "Inodes store file metadata and block pointers while directories map names to inode numbers.",
+              "heading": "Inodes & Directories",
+              "id": "b769c44c-98da-440e-9761-c28020b06bce",
+              "important": true,
+              "keyTakeaway": "Decouples human-readable names from physical disk layout."
+            },
+            {
+              "detail": "Write-ahead logs record metadata changes before committing them so crashes leave consistent state.",
+              "heading": "Journaling & Crash Safety",
+              "id": "c3744aa4-3229-4fe2-bdc6-ed8ef8806725",
+              "important": false,
+              "keyTakeaway": "Prevents orphaned blocks and corrupted directory trees."
+            }
+          ],
+          "title": "File Systems & Storage"
+        },
+        {
+          "color": "#10B981",
+          "id": "branch-4",
+          "overview": "Privilege separation between user space and hardware-controlling kernel space.",
+          "points": [
+            {
+              "detail": "Controlled CPU mode switches (Ring 3 to Ring 0) allow apps to request I/O or memory safely.",
+              "heading": "System Calls & Traps",
+              "id": "f5a34307-f96c-47e7-ac80-4058d7bb3098",
+              "important": true,
+              "keyTakeaway": "Applications cannot directly touch hardware or other processes' memory."
+            },
+            {
+              "detail": "Monolithic kernels run drivers in kernel space for speed; microkernels isolate them in user space.",
+              "heading": "Monolithic vs Microkernel",
+              "id": "e4a41aba-8933-49d4-9e44-c3135fadd90e",
+              "important": false,
+              "keyTakeaway": "Trades raw IPC performance against fault isolation."
+            }
+          ],
+          "title": "Kernel & Security"
+        }
+      ],
+      "subject": "Computer Science",
+      "title": "Operating Systems — Revision Notes",
+      "updatedAt": "2026-12-11T15:57:03.686653+00:00"
+    },
+    "provider": "mock",
+    "createdAt": "2026-12-11T15:57:03.729657+00:00",
+    "updatedAt": "2026-12-11T15:57:03.729657+00:00"
+  },
+  {
+    "id": "c6faa896-6b45-45c9-b88c-3c5f8afefefb",
+    "title": "Algebra",
+    "topic": "Algebra",
+    "subject": "Mathematics",
+    "difficulty": "Intermediate",
+    "summary": "Algebra is a pivotal concept in Mathematics. This intermediate-level mind map organizes Algebra into clear pillars covering core principles, structural components, real-world applications, and critical analysis.",
+    "nodes": [
+      {
+        "data": {
+          "collapsed": false,
+          "color": "#8B5CF6",
+          "difficulty": "Intermediate",
+          "example": "Explore the surrounding branches to dive into every dimension of Algebra.",
+          "explanation": "Algebra is a pivotal concept in Mathematics. This intermediate-level mind map organizes Algebra into clear pillars covering core principles, structural components, real-world applications, and critical analysis.",
+          "glow": "rgba(139, 92, 246, 0.45)",
+          "keyPoint": "Central topic for Mathematics (Intermediate level).",
+          "label": "Algebra",
+          "level": 0,
+          "parentId": null,
+          "subject": "Mathematics",
+          "summary": "Algebra is a pivotal concept in Mathematics. This intermediate-level mind map organizes Algebra into clear pillars covering core principles, structural components, real-world applications, and critical analysis."
+        },
+        "id": "root",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "mindMapNode"
+      },
+      {
+        "data": {
+          "branchIndex": 0,
+          "collapsed": false,
+          "color": "#8B5CF6",
+          "example": "Click any sub-node under 'Core Concepts & Definitions' for worked examples.",
+          "explanation": "Essential vocabulary, mental models, and building blocks behind Algebra.",
+          "glow": "rgba(139, 92, 246, 0.35)",
+          "keyPoint": "Essential vocabulary, mental models, and building blocks behind Algebra.",
+          "label": "Core Concepts & Definitions",
+          "level": 1,
+          "parentId": "root",
+          "summary": "Essential vocabulary, mental models, and building blocks behind Algebra."
+        },
+        "id": "branch-1",
+        "position": {
+          "x": 0,
+          "y": -340
+        },
+        "type": "mindMapNode"
+      },
+      {
+        "data": {
+          "branchIndex": 0,
+          "collapsed": false,
+          "color": "#8B5CF6",
+          "example": "Creating a concise glossary mapping primary terms in Algebra to concrete mental models.",
+          "explanation": "Defines the fundamental terms and abstractions needed to reason accurately about Algebra within Mathematics (core mechanisms, relationships, and applied problem-solving).",
+          "glow": "rgba(139, 92, 246, 0.35)",
+          "keyPoint": "Precise definitions prevent ambiguity when solving Mathematics problems.",
+          "label": "Key Terminology in Algebra",
+          "level": 2,
+          "parentId": "branch-1",
+          "summary": "Defines the fundamental terms and abstractions needed to reason accurately about Algebra within Mathematics (core mechanisms, relationships, and applied problem-solving)."
+        },
+        "id": "branch-1-leaf-1",
+        "position": {
+          "x": -232,
+          "y": -575
+        },
+        "type": "mindMapNode"
+      },
+      {
+        "data": {
+          "branchIndex": 0,
+          "collapsed": false,
+          "color": "#8B5CF6",
+          "example": "Tracing a step-by-step input-to-output walkthrough of Algebra in practice.",
+          "explanation": "Explains the underlying cause-and-effect rules that govern how Algebra operates.",
+          "glow": "rgba(139, 92, 246, 0.35)",
+          "keyPoint": "Mastering first principles lets you derive details instead of memorizing them.",
+          "label": "First Principles & Mechanism",
+          "level": 2,
+          "parentId": "branch-1",
+          "summary": "Explains the underlying cause-and-effect rules that govern how Algebra operates."
+        },
+        "id": "branch-1-leaf-2",
+        "position": {
+          "x": 0,
+          "y": -670
+        },
+        "type": "mindMapNode"
+      },
+      {
+        "data": {
+          "branchIndex": 0,
+          "collapsed": false,
+          "color": "#8B5CF6",
+          "example": "Comparing legacy methods against modern Algebra frameworks in Mathematics.",
+          "explanation": "Shows what problem Algebra emerged to solve and how prior approaches fell short.",
+          "glow": "rgba(139, 92, 246, 0.35)",
+          "keyPoint": "Understanding why a concept exists clarifies when to apply it.",
+          "label": "Historical Context & Motivation",
+          "level": 2,
+          "parentId": "branch-1",
+          "summary": "Shows what problem Algebra emerged to solve and how prior approaches fell short."
+        },
+        "id": "branch-1-leaf-3",
+        "position": {
+          "x": 232,
+          "y": -575
+        },
+        "type": "mindMapNode"
+      },
+      {
+        "data": {
+          "branchIndex": 1,
+          "collapsed": false,
+          "color": "#06B6D4",
+          "example": "Click any sub-node under 'Real-World Applications' for worked examples.",
+          "explanation": "Where Algebra creates measurable impact across Mathematics and industry.",
+          "glow": "rgba(6, 182, 212, 0.35)",
+          "keyPoint": "Where Algebra creates measurable impact across Mathematics and industry.",
+          "label": "Real-World Applications",
+          "level": 1,
+          "parentId": "root",
+          "summary": "Where Algebra creates measurable impact across Mathematics and industry."
+        },
+        "id": "branch-2",
+        "position": {
+          "x": 430,
+          "y": 0
+        },
+        "type": "mindMapNode"
+      },
+      {
+        "data": {
+          "branchIndex": 1,
+          "collapsed": false,
+          "color": "#06B6D4",
+          "example": "Applying Algebra techniques to solve a benchmark Mathematics problem.",
+          "explanation": "Walks through a realistic scenario applying Algebra from problem statement to solution.",
+          "glow": "rgba(6, 182, 212, 0.35)",
+          "keyPoint": "Worked examples bridge abstract theory and exam execution.",
+          "label": "Case Study & Worked Example",
+          "level": 2,
+          "parentId": "branch-2",
+          "summary": "Walks through a realistic scenario applying Algebra from problem statement to solution."
+        },
+        "id": "branch-2-leaf-1",
+        "position": {
+          "x": 731,
+          "y": -136
+        },
+        "type": "mindMapNode"
+      },
+      {
+        "data": {
+          "branchIndex": 1,
+          "collapsed": false,
+          "color": "#06B6D4",
+          "example": "How practitioners measure and validate outcomes when using Algebra.",
+          "explanation": "Connects Algebra to contemporary methods, experiments, or engineering workflows.",
+          "glow": "rgba(6, 182, 212, 0.35)",
+          "keyPoint": "Practical context reinforces long-term memory retention.",
+          "label": "Modern Tools & Practice",
+          "level": 2,
+          "parentId": "branch-2",
+          "summary": "Connects Algebra to contemporary methods, experiments, or engineering workflows."
+        },
+        "id": "branch-2-leaf-2",
+        "position": {
+          "x": 731,
+          "y": 136
+        },
+        "type": "mindMapNode"
+      },
+      {
+        "data": {
+          "branchIndex": 2,
+          "collapsed": false,
+          "color": "#D946EF",
+          "example": "Click any sub-node under 'Structure & Components' for worked examples.",
+          "explanation": "The interconnected parts that make up Algebra and how they interact.",
+          "glow": "rgba(217, 70, 239, 0.35)",
+          "keyPoint": "The interconnected parts that make up Algebra and how they interact.",
+          "label": "Structure & Components",
+          "level": 1,
+          "parentId": "root",
+          "summary": "The interconnected parts that make up Algebra and how they interact."
+        },
+        "id": "branch-3",
+        "position": {
+          "x": 0,
+          "y": 340
+        },
+        "type": "mindMapNode"
+      },
+      {
+        "data": {
+          "branchIndex": 2,
+          "collapsed": false,
+          "color": "#D946EF",
+          "example": "Diagramming the core stages or layers of a standard Algebra workflow.",
+          "explanation": "Breaks Algebra into distinct functional subsystems or theoretical pillars.",
+          "glow": "rgba(217, 70, 239, 0.35)",
+          "keyPoint": "Decomposing complex topics reduces cognitive load during revision.",
+          "label": "Primary Building Blocks",
+          "level": 2,
+          "parentId": "branch-3",
+          "summary": "Breaks Algebra into distinct functional subsystems or theoretical pillars."
+        },
+        "id": "branch-3-leaf-1",
+        "position": {
+          "x": 232,
+          "y": 575
+        },
+        "type": "mindMapNode"
+      },
+      {
+        "data": {
+          "branchIndex": 2,
+          "collapsed": false,
+          "color": "#D946EF",
+          "example": "Analyzing feedback loops and bottlenecks within Algebra.",
+          "explanation": "Highlights how changes in one component of Algebra propagate across the whole system.",
+          "glow": "rgba(217, 70, 239, 0.35)",
+          "keyPoint": "Exam questions frequently test interactions between components.",
+          "label": "Relationships & Dependencies",
+          "level": 2,
+          "parentId": "branch-3",
+          "summary": "Highlights how changes in one component of Algebra propagate across the whole system."
+        },
+        "id": "branch-3-leaf-2",
+        "position": {
+          "x": 0,
+          "y": 670
+        },
+        "type": "mindMapNode"
+      },
+      {
+        "data": {
+          "branchIndex": 2,
+          "collapsed": false,
+          "color": "#D946EF",
+          "example": "Testing edge cases where standard Algebra assumptions break down.",
+          "explanation": "Identifies boundaries, invariants, and assumptions where Algebra holds true.",
+          "glow": "rgba(217, 70, 239, 0.35)",
+          "keyPoint": "Knowing limits prevents misapplying models out of context.",
+          "label": "Governing Rules & Constraints",
+          "level": 2,
+          "parentId": "branch-3",
+          "summary": "Identifies boundaries, invariants, and assumptions where Algebra holds true."
+        },
+        "id": "branch-3-leaf-3",
+        "position": {
+          "x": -232,
+          "y": 575
+        },
+        "type": "mindMapNode"
+      },
+      {
+        "data": {
+          "branchIndex": 3,
+          "collapsed": false,
+          "color": "#10B981",
+          "example": "Click any sub-node under 'Analysis, Pitfalls & Mastery' for worked examples.",
+          "explanation": "Common misconceptions, comparative tradeoffs, and exam-ready synthesis for Algebra.",
+          "glow": "rgba(16, 185, 129, 0.35)",
+          "keyPoint": "Common misconceptions, comparative tradeoffs, and exam-ready synthesis for Algebra.",
+          "label": "Analysis, Pitfalls & Mastery",
+          "level": 1,
+          "parentId": "root",
+          "summary": "Common misconceptions, comparative tradeoffs, and exam-ready synthesis for Algebra."
+        },
+        "id": "branch-4",
+        "position": {
+          "x": -430,
+          "y": 0
+        },
+        "type": "mindMapNode"
+      },
+      {
+        "data": {
+          "branchIndex": 3,
+          "collapsed": false,
+          "color": "#10B981",
+          "example": "Distinguishing closely related concepts in Algebra that look similar on surface inspection.",
+          "explanation": "Clarifies subtle traps students often encounter when first learning Algebra.",
+          "glow": "rgba(16, 185, 129, 0.35)",
+          "keyPoint": "Spotting traps early boosts accuracy under timed exam conditions.",
+          "label": "Common Misconceptions",
+          "level": 2,
+          "parentId": "branch-4",
+          "summary": "Clarifies subtle traps students often encounter when first learning Algebra."
+        },
+        "id": "branch-4-leaf-1",
+        "position": {
+          "x": -665,
+          "y": 232
+        },
+        "type": "mindMapNode"
+      },
+      {
+        "data": {
+          "branchIndex": 3,
+          "collapsed": false,
+          "color": "#10B981",
+          "example": "Building a comparison matrix contrasting Algebra against competing Mathematics models.",
+          "explanation": "Evaluates strengths, limitations, and alternative approaches to Algebra.",
+          "glow": "rgba(16, 185, 129, 0.35)",
+          "keyPoint": "Critical comparison demonstrates mastery at the Intermediate level.",
+          "label": "Tradeoffs & Comparisons",
+          "level": 2,
+          "parentId": "branch-4",
+          "summary": "Evaluates strengths, limitations, and alternative approaches to Algebra."
+        },
+        "id": "branch-4-leaf-2",
+        "position": {
+          "x": -760,
+          "y": 0
+        },
+        "type": "mindMapNode"
+      },
+      {
+        "data": {
+          "branchIndex": 3,
+          "collapsed": false,
+          "color": "#10B981",
+          "example": "Mapping prerequisite concepts leading into Algebra and advanced extensions beyond it.",
+          "explanation": "Links Algebra to advanced follow-on themes in Mathematics for continuous learning.",
+          "glow": "rgba(16, 185, 129, 0.35)",
+          "keyPoint": "Connect new knowledge to existing mental maps for durable recall.",
+          "label": "Synthesis & Next Topics",
+          "level": 2,
+          "parentId": "branch-4",
+          "summary": "Links Algebra to advanced follow-on themes in Mathematics for continuous learning."
+        },
+        "id": "branch-4-leaf-3",
+        "position": {
+          "x": -665,
+          "y": -232
+        },
+        "type": "mindMapNode"
+      }
+    ],
+    "edges": [
+      {
+        "animated": false,
+        "data": {
+          "color": "#8B5CF6"
+        },
+        "id": "e-root-branch-1",
+        "source": "root",
+        "style": {
+          "stroke": "#8B5CF6",
+          "strokeWidth": 2.4
+        },
+        "target": "branch-1",
+        "type": "smoothstep"
+      },
+      {
+        "animated": false,
+        "data": {
+          "color": "#8B5CF6"
+        },
+        "id": "e-branch-1-branch-1-leaf-1",
+        "source": "branch-1",
+        "style": {
+          "stroke": "#8B5CF6",
+          "strokeOpacity": 0.78,
+          "strokeWidth": 1.75
+        },
+        "target": "branch-1-leaf-1",
+        "type": "smoothstep"
+      },
+      {
+        "animated": false,
+        "data": {
+          "color": "#8B5CF6"
+        },
+        "id": "e-branch-1-branch-1-leaf-2",
+        "source": "branch-1",
+        "style": {
+          "stroke": "#8B5CF6",
+          "strokeOpacity": 0.78,
+          "strokeWidth": 1.75
+        },
+        "target": "branch-1-leaf-2",
+        "type": "smoothstep"
+      },
+      {
+        "animated": false,
+        "data": {
+          "color": "#8B5CF6"
+        },
+        "id": "e-branch-1-branch-1-leaf-3",
+        "source": "branch-1",
+        "style": {
+          "stroke": "#8B5CF6",
+          "strokeOpacity": 0.78,
+          "strokeWidth": 1.75
+        },
+        "target": "branch-1-leaf-3",
+        "type": "smoothstep"
+      },
+      {
+        "animated": false,
+        "data": {
+          "color": "#06B6D4"
+        },
+        "id": "e-root-branch-2",
+        "source": "root",
+        "style": {
+          "stroke": "#06B6D4",
+          "strokeWidth": 2.4
+        },
+        "target": "branch-2",
+        "type": "smoothstep"
+      },
+      {
+        "animated": false,
+        "data": {
+          "color": "#06B6D4"
+        },
+        "id": "e-branch-2-branch-2-leaf-1",
+        "source": "branch-2",
+        "style": {
+          "stroke": "#06B6D4",
+          "strokeOpacity": 0.78,
+          "strokeWidth": 1.75
+        },
+        "target": "branch-2-leaf-1",
+        "type": "smoothstep"
+      },
+      {
+        "animated": false,
+        "data": {
+          "color": "#06B6D4"
+        },
+        "id": "e-branch-2-branch-2-leaf-2",
+        "source": "branch-2",
+        "style": {
+          "stroke": "#06B6D4",
+          "strokeOpacity": 0.78,
+          "strokeWidth": 1.75
+        },
+        "target": "branch-2-leaf-2",
+        "type": "smoothstep"
+      },
+      {
+        "animated": false,
+        "data": {
+          "color": "#D946EF"
+        },
+        "id": "e-root-branch-3",
+        "source": "root",
+        "style": {
+          "stroke": "#D946EF",
+          "strokeWidth": 2.4
+        },
+        "target": "branch-3",
+        "type": "smoothstep"
+      },
+      {
+        "animated": false,
+        "data": {
+          "color": "#D946EF"
+        },
+        "id": "e-branch-3-branch-3-leaf-1",
+        "source": "branch-3",
+        "style": {
+          "stroke": "#D946EF",
+          "strokeOpacity": 0.78,
+          "strokeWidth": 1.75
+        },
+        "target": "branch-3-leaf-1",
+        "type": "smoothstep"
+      },
+      {
+        "animated": false,
+        "data": {
+          "color": "#D946EF"
+        },
+        "id": "e-branch-3-branch-3-leaf-2",
+        "source": "branch-3",
+        "style": {
+          "stroke": "#D946EF",
+          "strokeOpacity": 0.78,
+          "strokeWidth": 1.75
+        },
+        "target": "branch-3-leaf-2",
+        "type": "smoothstep"
+      },
+      {
+        "animated": false,
+        "data": {
+          "color": "#D946EF"
+        },
+        "id": "e-branch-3-branch-3-leaf-3",
+        "source": "branch-3",
+        "style": {
+          "stroke": "#D946EF",
+          "strokeOpacity": 0.78,
+          "strokeWidth": 1.75
+        },
+        "target": "branch-3-leaf-3",
+        "type": "smoothstep"
+      },
+      {
+        "animated": false,
+        "data": {
+          "color": "#10B981"
+        },
+        "id": "e-root-branch-4",
+        "source": "root",
+        "style": {
+          "stroke": "#10B981",
+          "strokeWidth": 2.4
+        },
+        "target": "branch-4",
+        "type": "smoothstep"
+      },
+      {
+        "animated": false,
+        "data": {
+          "color": "#10B981"
+        },
+        "id": "e-branch-4-branch-4-leaf-1",
+        "source": "branch-4",
+        "style": {
+          "stroke": "#10B981",
+          "strokeOpacity": 0.78,
+          "strokeWidth": 1.75
+        },
+        "target": "branch-4-leaf-1",
+        "type": "smoothstep"
+      },
+      {
+        "animated": false,
+        "data": {
+          "color": "#10B981"
+        },
+        "id": "e-branch-4-branch-4-leaf-2",
+        "source": "branch-4",
+        "style": {
+          "stroke": "#10B981",
+          "strokeOpacity": 0.78,
+          "strokeWidth": 1.75
+        },
+        "target": "branch-4-leaf-2",
+        "type": "smoothstep"
+      },
+      {
+        "animated": false,
+        "data": {
+          "color": "#10B981"
+        },
+        "id": "e-branch-4-branch-4-leaf-3",
+        "source": "branch-4",
+        "style": {
+          "stroke": "#10B981",
+          "strokeOpacity": 0.78,
+          "strokeWidth": 1.75
+        },
+        "target": "branch-4-leaf-3",
+        "type": "smoothstep"
+      }
+    ],
+    "notes": {
+      "difficulty": "Intermediate",
+      "overview": "Algebra is a pivotal concept in Mathematics. This intermediate-level mind map organizes Algebra into clear pillars covering core principles, structural components, real-world applications, and critical analysis.",
+      "quickChecklist": [
+        "Can you explain Algebra clearly in 60 seconds?",
+        "Can you trace how each main branch connects to the central idea?",
+        "Have you reviewed the highlighted key takeaways and worked examples?"
+      ],
+      "sections": [
+        {
+          "color": "#8B5CF6",
+          "id": "branch-1",
+          "overview": "Essential vocabulary, mental models, and building blocks behind Algebra.",
+          "points": [
+            {
+              "detail": "Defines the fundamental terms and abstractions needed to reason accurately about Algebra within Mathematics (core mechanisms, relationships, and applied problem-solving).",
+              "heading": "Key Terminology in Algebra",
+              "id": "653cd471-ad34-42a1-8566-75f61f8fbf58",
+              "important": true,
+              "keyTakeaway": "Precise definitions prevent ambiguity when solving Mathematics problems."
+            },
+            {
+              "detail": "Explains the underlying cause-and-effect rules that govern how Algebra operates.",
+              "heading": "First Principles & Mechanism",
+              "id": "934af518-9a60-4f0e-9dfc-24f02467d0bd",
+              "important": false,
+              "keyTakeaway": "Mastering first principles lets you derive details instead of memorizing them."
+            },
+            {
+              "detail": "Shows what problem Algebra emerged to solve and how prior approaches fell short.",
+              "heading": "Historical Context & Motivation",
+              "id": "60dde8ee-8eb9-4215-92b2-611bc6e12eab",
+              "important": false,
+              "keyTakeaway": "Understanding why a concept exists clarifies when to apply it."
+            }
+          ],
+          "title": "Core Concepts & Definitions"
+        },
+        {
+          "color": "#06B6D4",
+          "id": "branch-2",
+          "overview": "Where Algebra creates measurable impact across Mathematics and industry.",
+          "points": [
+            {
+              "detail": "Walks through a realistic scenario applying Algebra from problem statement to solution.",
+              "heading": "Case Study & Worked Example",
+              "id": "9d28baac-e824-4d16-af6e-c233060073fd",
+              "important": true,
+              "keyTakeaway": "Worked examples bridge abstract theory and exam execution."
+            },
+            {
+              "detail": "Connects Algebra to contemporary methods, experiments, or engineering workflows.",
+              "heading": "Modern Tools & Practice",
+              "id": "5fd99b57-0379-4ea3-881c-06021d07354d",
+              "important": false,
+              "keyTakeaway": "Practical context reinforces long-term memory retention."
+            }
+          ],
+          "title": "Real-World Applications"
+        },
+        {
+          "color": "#D946EF",
+          "id": "branch-3",
+          "overview": "The interconnected parts that make up Algebra and how they interact.",
+          "points": [
+            {
+              "detail": "Breaks Algebra into distinct functional subsystems or theoretical pillars.",
+              "heading": "Primary Building Blocks",
+              "id": "494bc8da-7be8-46a9-9433-d33c6a17abe7",
+              "important": true,
+              "keyTakeaway": "Decomposing complex topics reduces cognitive load during revision."
+            },
+            {
+              "detail": "Highlights how changes in one component of Algebra propagate across the whole system.",
+              "heading": "Relationships & Dependencies",
+              "id": "58140033-701c-4e9b-90a6-ea786b35dce7",
+              "important": false,
+              "keyTakeaway": "Exam questions frequently test interactions between components."
+            },
+            {
+              "detail": "Identifies boundaries, invariants, and assumptions where Algebra holds true.",
+              "heading": "Governing Rules & Constraints",
+              "id": "aab5ab4f-6f09-4995-9b05-52dc57289f0f",
+              "important": false,
+              "keyTakeaway": "Knowing limits prevents misapplying models out of context."
+            }
+          ],
+          "title": "Structure & Components"
+        },
+        {
+          "color": "#10B981",
+          "id": "branch-4",
+          "overview": "Common misconceptions, comparative tradeoffs, and exam-ready synthesis for Algebra.",
+          "points": [
+            {
+              "detail": "Clarifies subtle traps students often encounter when first learning Algebra.",
+              "heading": "Common Misconceptions",
+              "id": "2601fc7d-76d0-4ee6-af6a-55b9ddbb2c2d",
+              "important": true,
+              "keyTakeaway": "Spotting traps early boosts accuracy under timed exam conditions."
+            },
+            {
+              "detail": "Evaluates strengths, limitations, and alternative approaches to Algebra.",
+              "heading": "Tradeoffs & Comparisons",
+              "id": "10a05ef0-0dc6-4795-99a8-1931a2b9ba16",
+              "important": false,
+              "keyTakeaway": "Critical comparison demonstrates mastery at the Intermediate level."
+            },
+            {
+              "detail": "Links Algebra to advanced follow-on themes in Mathematics for continuous learning.",
+              "heading": "Synthesis & Next Topics",
+              "id": "089ee25e-9300-4266-ab04-4e9329acebb2",
+              "important": false,
+              "keyTakeaway": "Connect new knowledge to existing mental maps for durable recall."
+            }
+          ],
+          "title": "Analysis, Pitfalls & Mastery"
+        }
+      ],
+      "subject": "Mathematics",
+      "title": "Algebra — Revision Notes",
+      "updatedAt": "2026-12-11T15:55:43.437756+00:00"
+    },
+    "provider": "mock",
+    "createdAt": "2026-12-11T15:55:43.455449+00:00",
+    "updatedAt": "2026-12-11T15:55:43.455449+00:00"
+  },
+  {
+    "id": "c7f77ba0-9278-4e4f-8b60-ac532b72cc98",
+    "title": "Photosynthesis",
+    "topic": "Photosynthesis",
+    "subject": "Biology",
+    "difficulty": "Beginner",
+    "summary": "Photosynthesis converts solar energy, water, and carbon dioxide into glucose and oxygen inside chloroplasts, sustaining nearly all life on Earth.",
+    "nodes": [
+      {
+        "data": {
+          "collapsed": false,
+          "color": "#8B5CF6",
+          "difficulty": "Beginner",
+          "example": "Explore the surrounding branches to dive into every dimension of Photosynthesis.",
+          "explanation": "Photosynthesis converts solar energy, water, and carbon dioxide into glucose and oxygen inside chloroplasts, sustaining nearly all life on Earth.",
+          "glow": "rgba(139, 92, 246, 0.45)",
+          "keyPoint": "Central topic for Biology (Beginner level).",
+          "label": "Photosynthesis",
+          "level": 0,
+          "parentId": null,
+          "subject": "Biology",
+          "summary": "Photosynthesis converts solar energy, water, and carbon dioxide into glucose and oxygen inside chloroplasts, sustaining nearly all life on Earth."
+        },
+        "id": "root",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "mindMapNode"
+      },
+      {
+        "data": {
+          "branchIndex": 0,
+          "collapsed": false,
+          "color": "#8B5CF6",
+          "example": "Click any sub-node under 'Chloroplast Structure' for worked examples.",
+          "explanation": "Specialized plant organelle housing pigments and enzymes for light capture and carbon fixation.",
+          "glow": "rgba(139, 92, 246, 0.35)",
+          "keyPoint": "Specialized plant organelle housing pigments and enzymes for light capture and carbon fixation.",
+          "label": "Chloroplast Structure",
+          "level": 1,
+          "parentId": "root",
+          "summary": "Specialized plant organelle housing pigments and enzymes for light capture and carbon fixation."
+        },
+        "id": "branch-1",
+        "position": {
+          "x": 0,
+          "y": -340
+        },
+        "type": "mindMapNode"
+      },
+      {
+        "data": {
+          "branchIndex": 0,
+          "collapsed": false,
+          "color": "#8B5CF6",
+          "example": "Chlorophyll molecules embedded in thylakoid membranes absorb red and blue photons.",
+          "explanation": "Flattened membrane sacs stacked into grana where light-dependent reactions occur.",
+          "glow": "rgba(139, 92, 246, 0.35)",
+          "keyPoint": "High surface area maximizes photon capture and proton gradient formation.",
+          "label": "Thylakoid Membranes",
+          "level": 2,
+          "parentId": "branch-1",
+          "summary": "Flattened membrane sacs stacked into grana where light-dependent reactions occur."
+        },
+        "id": "branch-1-leaf-1",
+        "position": {
+          "x": -232,
+          "y": -575
+        },
+        "type": "mindMapNode"
+      },
+      {
+        "data": {
+          "branchIndex": 0,
+          "collapsed": false,
+          "color": "#8B5CF6",
+          "example": "CO2 diffuses into the stroma to be fixed into organic 3-carbon sugars.",
+          "explanation": "Fluid-filled space surrounding thylakoids containing Rubisco and Calvin cycle enzymes.",
+          "glow": "rgba(139, 92, 246, 0.35)",
+          "keyPoint": "Separates ATP/NADPH generation from sugar synthesis.",
+          "label": "Stroma Matrix",
+          "level": 2,
+          "parentId": "branch-1",
+          "summary": "Fluid-filled space surrounding thylakoids containing Rubisco and Calvin cycle enzymes."
+        },
+        "id": "branch-1-leaf-2",
+        "position": {
+          "x": 0,
+          "y": -670
+        },
+        "type": "mindMapNode"
+      },
+      {
+        "data": {
+          "branchIndex": 0,
+          "collapsed": false,
+          "color": "#8B5CF6",
+          "example": "Photosystem II splits water molecules (photolysis), releasing O2 gas.",
+          "explanation": "Protein-pigment complexes that excite electrons and initiate the electron transport chain.",
+          "glow": "rgba(139, 92, 246, 0.35)",
+          "keyPoint": "PSII acts first in the Z-scheme despite its historical naming.",
+          "label": "Photosystems I & II",
+          "level": 2,
+          "parentId": "branch-1",
+          "summary": "Protein-pigment complexes that excite electrons and initiate the electron transport chain."
+        },
+        "id": "branch-1-leaf-3",
+        "position": {
+          "x": 232,
+          "y": -575
+        },
+        "type": "mindMapNode"
+      },
+      {
+        "data": {
+          "branchIndex": 1,
+          "collapsed": false,
+          "color": "#06B6D4",
+          "example": "Click any sub-node under 'Light-Dependent Reactions' for worked examples.",
+          "explanation": "Capture solar energy to split water and produce chemical energy carriers ATP and NADPH.",
+          "glow": "rgba(6, 182, 212, 0.35)",
+          "keyPoint": "Capture solar energy to split water and produce chemical energy carriers ATP and NADPH.",
+          "label": "Light-Dependent Reactions",
+          "level": 1,
+          "parentId": "root",
+          "summary": "Capture solar energy to split water and produce chemical energy carriers ATP and NADPH."
+        },
+        "id": "branch-2",
+        "position": {
+          "x": 430,
+          "y": 0
+        },
+        "type": "mindMapNode"
+      },
+      {
+        "data": {
+          "branchIndex": 1,
+          "collapsed": false,
+          "color": "#06B6D4",
+          "example": "Two water molecules yield 1 O2, 4 H+, and 4 energized electrons.",
+          "explanation": "Light energy splits H2O into protons, electrons, and molecular oxygen.",
+          "glow": "rgba(6, 182, 212, 0.35)",
+          "keyPoint": "Water is the ultimate electron donor in oxygenic photosynthesis.",
+          "label": "Photolysis of Water",
+          "level": 2,
+          "parentId": "branch-2",
+          "summary": "Light energy splits H2O into protons, electrons, and molecular oxygen."
+        },
+        "id": "branch-2-leaf-1",
+        "position": {
+          "x": 665,
+          "y": -232
+        },
+        "type": "mindMapNode"
+      },
+      {
+        "data": {
+          "branchIndex": 1,
+          "collapsed": false,
+          "color": "#06B6D4",
+          "example": "Creates an electrochemical proton motive force across the thylakoid membrane.",
+          "explanation": "Excited electrons pass through plastoquinone and cytochrome b6f, pumping protons into the lumen.",
+          "glow": "rgba(6, 182, 212, 0.35)",
+          "keyPoint": "Links light absorption directly to proton gradient creation.",
+          "label": "Electron Transport Chain",
+          "level": 2,
+          "parentId": "branch-2",
+          "summary": "Excited electrons pass through plastoquinone and cytochrome b6f, pumping protons into the lumen."
+        },
+        "id": "branch-2-leaf-2",
+        "position": {
+          "x": 760,
+          "y": 0
+        },
+        "type": "mindMapNode"
+      },
+      {
+        "data": {
+          "branchIndex": 1,
+          "collapsed": false,
+          "color": "#06B6D4",
+          "example": "Analogous to mitochondrial oxidative phosphorylation, called photophosphorylation.",
+          "explanation": "Protons flow down their gradient through ATP synthase, phosphorylating ADP into ATP.",
+          "glow": "rgba(6, 182, 212, 0.35)",
+          "keyPoint": "Produces ATP and NADPH required to power the Calvin cycle.",
+          "label": "Chemiosmosis & ATP Synthase",
+          "level": 2,
+          "parentId": "branch-2",
+          "summary": "Protons flow down their gradient through ATP synthase, phosphorylating ADP into ATP."
+        },
+        "id": "branch-2-leaf-3",
+        "position": {
+          "x": 665,
+          "y": 232
+        },
+        "type": "mindMapNode"
+      },
+      {
+        "data": {
+          "branchIndex": 2,
+          "collapsed": false,
+          "color": "#D946EF",
+          "example": "Click any sub-node under 'Calvin Cycle' for worked examples.",
+          "explanation": "Light-independent reactions in the stroma that fix atmospheric CO2 into carbohydrates.",
+          "glow": "rgba(217, 70, 239, 0.35)",
+          "keyPoint": "Light-independent reactions in the stroma that fix atmospheric CO2 into carbohydrates.",
+          "label": "Calvin Cycle",
+          "level": 1,
+          "parentId": "root",
+          "summary": "Light-independent reactions in the stroma that fix atmospheric CO2 into carbohydrates."
+        },
+        "id": "branch-3",
+        "position": {
+          "x": 0,
+          "y": 340
+        },
+        "type": "mindMapNode"
+      },
+      {
+        "data": {
+          "branchIndex": 2,
+          "collapsed": false,
+          "color": "#D946EF",
+          "example": "3 molecules of CO2 yield 6 molecules of 3-PGA.",
+          "explanation": "Rubisco attaches CO2 to 5-carbon RuBP, forming unstable 6-carbon intermediates that split into 3-PGA.",
+          "glow": "rgba(217, 70, 239, 0.35)",
+          "keyPoint": "Rubisco is the most abundant protein on Earth.",
+          "label": "Carbon Fixation",
+          "level": 2,
+          "parentId": "branch-3",
+          "summary": "Rubisco attaches CO2 to 5-carbon RuBP, forming unstable 6-carbon intermediates that split into 3-PGA."
+        },
+        "id": "branch-3-leaf-1",
+        "position": {
+          "x": 232,
+          "y": 575
+        },
+        "type": "mindMapNode"
+      },
+      {
+        "data": {
+          "branchIndex": 2,
+          "collapsed": false,
+          "color": "#D946EF",
+          "example": "Out of 6 G3P molecules formed, 1 exits to build glucose and sucrose.",
+          "explanation": "ATP and NADPH reduce 3-PGA into energy-rich glyceraldehyde-3-phosphate (G3P).",
+          "glow": "rgba(217, 70, 239, 0.35)",
+          "keyPoint": "Consumes 6 ATP and 6 NADPH per 3 CO2 fixed.",
+          "label": "Reduction Phase",
+          "level": 2,
+          "parentId": "branch-3",
+          "summary": "ATP and NADPH reduce 3-PGA into energy-rich glyceraldehyde-3-phosphate (G3P)."
+        },
+        "id": "branch-3-leaf-2",
+        "position": {
+          "x": 0,
+          "y": 670
+        },
+        "type": "mindMapNode"
+      },
+      {
+        "data": {
+          "branchIndex": 2,
+          "collapsed": false,
+          "color": "#D946EF",
+          "example": "Ensures the cycle can continuously accept incoming CO2.",
+          "explanation": "Remaining 5 G3P molecules are rearranged using ATP to regenerate 3 RuBP acceptors.",
+          "glow": "rgba(217, 70, 239, 0.35)",
+          "keyPoint": "Requires 3 additional ATP per turn of three CO2 molecules.",
+          "label": "Regeneration of RuBP",
+          "level": 2,
+          "parentId": "branch-3",
+          "summary": "Remaining 5 G3P molecules are rearranged using ATP to regenerate 3 RuBP acceptors."
+        },
+        "id": "branch-3-leaf-3",
+        "position": {
+          "x": -232,
+          "y": 575
+        },
+        "type": "mindMapNode"
+      },
+      {
+        "data": {
+          "branchIndex": 3,
+          "collapsed": false,
+          "color": "#10B981",
+          "example": "Click any sub-node under 'Limiting Factors & Adaptations' for worked examples.",
+          "explanation": "Environmental variables and evolutionary pathways governing photosynthetic efficiency.",
+          "glow": "rgba(16, 185, 129, 0.35)",
+          "keyPoint": "Environmental variables and evolutionary pathways governing photosynthetic efficiency.",
+          "label": "Limiting Factors & Adaptations",
+          "level": 1,
+          "parentId": "root",
+          "summary": "Environmental variables and evolutionary pathways governing photosynthetic efficiency."
+        },
+        "id": "branch-4",
+        "position": {
+          "x": -430,
+          "y": 0
+        },
+        "type": "mindMapNode"
+      },
+      {
+        "data": {
+          "branchIndex": 3,
+          "collapsed": false,
+          "color": "#10B981",
+          "example": "Greenhouses enrich CO2 to boost crop yield under bright lighting.",
+          "explanation": "Rate increases with light intensity and CO2 until enzymes saturate or heat denatures proteins.",
+          "glow": "rgba(16, 185, 129, 0.35)",
+          "keyPoint": "Blackman's law: the scarcest factor caps the overall rate.",
+          "label": "Light, CO2 & Temperature",
+          "level": 2,
+          "parentId": "branch-4",
+          "summary": "Rate increases with light intensity and CO2 until enzymes saturate or heat denatures proteins."
+        },
+        "id": "branch-4-leaf-1",
+        "position": {
+          "x": -731,
+          "y": 136
+        },
+        "type": "mindMapNode"
+      },
+      {
+        "data": {
+          "branchIndex": 3,
+          "collapsed": false,
+          "color": "#10B981",
+          "example": "Corn uses C4 Kranz anatomy; desert cacti open stomata only at night (CAM).",
+          "explanation": "Spatial (C4) or temporal (CAM) CO2 concentration mechanisms minimize wasteful photorespiration.",
+          "glow": "rgba(16, 185, 129, 0.35)",
+          "keyPoint": "Crucial adaptations for hot, arid environments.",
+          "label": "C4 & CAM Pathways",
+          "level": 2,
+          "parentId": "branch-4",
+          "summary": "Spatial (C4) or temporal (CAM) CO2 concentration mechanisms minimize wasteful photorespiration."
+        },
+        "id": "branch-4-leaf-2",
+        "position": {
+          "x": -731,
+          "y": -136
+        },
+        "type": "mindMapNode"
+      }
+    ],
+    "edges": [
+      {
+        "animated": false,
+        "data": {
+          "color": "#8B5CF6"
+        },
+        "id": "e-root-branch-1",
+        "source": "root",
+        "style": {
+          "stroke": "#8B5CF6",
+          "strokeWidth": 2.4
+        },
+        "target": "branch-1",
+        "type": "smoothstep"
+      },
+      {
+        "animated": false,
+        "data": {
+          "color": "#8B5CF6"
+        },
+        "id": "e-branch-1-branch-1-leaf-1",
+        "source": "branch-1",
+        "style": {
+          "stroke": "#8B5CF6",
+          "strokeOpacity": 0.78,
+          "strokeWidth": 1.75
+        },
+        "target": "branch-1-leaf-1",
+        "type": "smoothstep"
+      },
+      {
+        "animated": false,
+        "data": {
+          "color": "#8B5CF6"
+        },
+        "id": "e-branch-1-branch-1-leaf-2",
+        "source": "branch-1",
+        "style": {
+          "stroke": "#8B5CF6",
+          "strokeOpacity": 0.78,
+          "strokeWidth": 1.75
+        },
+        "target": "branch-1-leaf-2",
+        "type": "smoothstep"
+      },
+      {
+        "animated": false,
+        "data": {
+          "color": "#8B5CF6"
+        },
+        "id": "e-branch-1-branch-1-leaf-3",
+        "source": "branch-1",
+        "style": {
+          "stroke": "#8B5CF6",
+          "strokeOpacity": 0.78,
+          "strokeWidth": 1.75
+        },
+        "target": "branch-1-leaf-3",
+        "type": "smoothstep"
+      },
+      {
+        "animated": false,
+        "data": {
+          "color": "#06B6D4"
+        },
+        "id": "e-root-branch-2",
+        "source": "root",
+        "style": {
+          "stroke": "#06B6D4",
+          "strokeWidth": 2.4
+        },
+        "target": "branch-2",
+        "type": "smoothstep"
+      },
+      {
+        "animated": false,
+        "data": {
+          "color": "#06B6D4"
+        },
+        "id": "e-branch-2-branch-2-leaf-1",
+        "source": "branch-2",
+        "style": {
+          "stroke": "#06B6D4",
+          "strokeOpacity": 0.78,
+          "strokeWidth": 1.75
+        },
+        "target": "branch-2-leaf-1",
+        "type": "smoothstep"
+      },
+      {
+        "animated": false,
+        "data": {
+          "color": "#06B6D4"
+        },
+        "id": "e-branch-2-branch-2-leaf-2",
+        "source": "branch-2",
+        "style": {
+          "stroke": "#06B6D4",
+          "strokeOpacity": 0.78,
+          "strokeWidth": 1.75
+        },
+        "target": "branch-2-leaf-2",
+        "type": "smoothstep"
+      },
+      {
+        "animated": false,
+        "data": {
+          "color": "#06B6D4"
+        },
+        "id": "e-branch-2-branch-2-leaf-3",
+        "source": "branch-2",
+        "style": {
+          "stroke": "#06B6D4",
+          "strokeOpacity": 0.78,
+          "strokeWidth": 1.75
+        },
+        "target": "branch-2-leaf-3",
+        "type": "smoothstep"
+      },
+      {
+        "animated": false,
+        "data": {
+          "color": "#D946EF"
+        },
+        "id": "e-root-branch-3",
+        "source": "root",
+        "style": {
+          "stroke": "#D946EF",
+          "strokeWidth": 2.4
+        },
+        "target": "branch-3",
+        "type": "smoothstep"
+      },
+      {
+        "animated": false,
+        "data": {
+          "color": "#D946EF"
+        },
+        "id": "e-branch-3-branch-3-leaf-1",
+        "source": "branch-3",
+        "style": {
+          "stroke": "#D946EF",
+          "strokeOpacity": 0.78,
+          "strokeWidth": 1.75
+        },
+        "target": "branch-3-leaf-1",
+        "type": "smoothstep"
+      },
+      {
+        "animated": false,
+        "data": {
+          "color": "#D946EF"
+        },
+        "id": "e-branch-3-branch-3-leaf-2",
+        "source": "branch-3",
+        "style": {
+          "stroke": "#D946EF",
+          "strokeOpacity": 0.78,
+          "strokeWidth": 1.75
+        },
+        "target": "branch-3-leaf-2",
+        "type": "smoothstep"
+      },
+      {
+        "animated": false,
+        "data": {
+          "color": "#D946EF"
+        },
+        "id": "e-branch-3-branch-3-leaf-3",
+        "source": "branch-3",
+        "style": {
+          "stroke": "#D946EF",
+          "strokeOpacity": 0.78,
+          "strokeWidth": 1.75
+        },
+        "target": "branch-3-leaf-3",
+        "type": "smoothstep"
+      },
+      {
+        "animated": false,
+        "data": {
+          "color": "#10B981"
+        },
+        "id": "e-root-branch-4",
+        "source": "root",
+        "style": {
+          "stroke": "#10B981",
+          "strokeWidth": 2.4
+        },
+        "target": "branch-4",
+        "type": "smoothstep"
+      },
+      {
+        "animated": false,
+        "data": {
+          "color": "#10B981"
+        },
+        "id": "e-branch-4-branch-4-leaf-1",
+        "source": "branch-4",
+        "style": {
+          "stroke": "#10B981",
+          "strokeOpacity": 0.78,
+          "strokeWidth": 1.75
+        },
+        "target": "branch-4-leaf-1",
+        "type": "smoothstep"
+      },
+      {
+        "animated": false,
+        "data": {
+          "color": "#10B981"
+        },
+        "id": "e-branch-4-branch-4-leaf-2",
+        "source": "branch-4",
+        "style": {
+          "stroke": "#10B981",
+          "strokeOpacity": 0.78,
+          "strokeWidth": 1.75
+        },
+        "target": "branch-4-leaf-2",
+        "type": "smoothstep"
+      }
+    ],
+    "notes": {
+      "difficulty": "Beginner",
+      "overview": "Photosynthesis converts solar energy, water, and carbon dioxide into glucose and oxygen inside chloroplasts, sustaining nearly all life on Earth.",
+      "quickChecklist": [
+        "Can you explain Photosynthesis clearly in 60 seconds?",
+        "Can you trace how each main branch connects to the central idea?",
+        "Have you reviewed the highlighted key takeaways and worked examples?"
+      ],
+      "sections": [
+        {
+          "color": "#8B5CF6",
+          "id": "branch-1",
+          "overview": "Specialized plant organelle housing pigments and enzymes for light capture and carbon fixation.",
+          "points": [
+            {
+              "detail": "Flattened membrane sacs stacked into grana where light-dependent reactions occur.",
+              "heading": "Thylakoid Membranes",
+              "id": "6aa64c3d-8b6e-49f2-9a0c-e1ae46792fda",
+              "important": true,
+              "keyTakeaway": "High surface area maximizes photon capture and proton gradient formation."
+            },
+            {
+              "detail": "Fluid-filled space surrounding thylakoids containing Rubisco and Calvin cycle enzymes.",
+              "heading": "Stroma Matrix",
+              "id": "06d95eb9-d9fa-46fb-800c-e6bf186344ba",
+              "important": false,
+              "keyTakeaway": "Separates ATP/NADPH generation from sugar synthesis."
+            },
+            {
+              "detail": "Protein-pigment complexes that excite electrons and initiate the electron transport chain.",
+              "heading": "Photosystems I & II",
+              "id": "c4dbd0bb-6dbb-4433-bdc2-cc176de52ce4",
+              "important": false,
+              "keyTakeaway": "PSII acts first in the Z-scheme despite its historical naming."
+            }
+          ],
+          "title": "Chloroplast Structure"
+        },
+        {
+          "color": "#06B6D4",
+          "id": "branch-2",
+          "overview": "Capture solar energy to split water and produce chemical energy carriers ATP and NADPH.",
+          "points": [
+            {
+              "detail": "Light energy splits H2O into protons, electrons, and molecular oxygen.",
+              "heading": "Photolysis of Water",
+              "id": "6d1ec760-ef2a-404a-a62a-f04cc4b775ab",
+              "important": true,
+              "keyTakeaway": "Water is the ultimate electron donor in oxygenic photosynthesis."
+            },
+            {
+              "detail": "Excited electrons pass through plastoquinone and cytochrome b6f, pumping protons into the lumen.",
+              "heading": "Electron Transport Chain",
+              "id": "c8638027-b59f-460e-9a0a-a29c00edb1b6",
+              "important": false,
+              "keyTakeaway": "Links light absorption directly to proton gradient creation."
+            },
+            {
+              "detail": "Protons flow down their gradient through ATP synthase, phosphorylating ADP into ATP.",
+              "heading": "Chemiosmosis & ATP Synthase",
+              "id": "7f6dd894-6580-4461-b86b-59e49434d7db",
+              "important": false,
+              "keyTakeaway": "Produces ATP and NADPH required to power the Calvin cycle."
+            }
+          ],
+          "title": "Light-Dependent Reactions"
+        },
+        {
+          "color": "#D946EF",
+          "id": "branch-3",
+          "overview": "Light-independent reactions in the stroma that fix atmospheric CO2 into carbohydrates.",
+          "points": [
+            {
+              "detail": "Rubisco attaches CO2 to 5-carbon RuBP, forming unstable 6-carbon intermediates that split into 3-PGA.",
+              "heading": "Carbon Fixation",
+              "id": "eefffd6b-98d2-4685-9c03-23fd389ba482",
+              "important": true,
+              "keyTakeaway": "Rubisco is the most abundant protein on Earth."
+            },
+            {
+              "detail": "ATP and NADPH reduce 3-PGA into energy-rich glyceraldehyde-3-phosphate (G3P).",
+              "heading": "Reduction Phase",
+              "id": "af186fc7-e561-466d-873c-fd2d43ad9200",
+              "important": false,
+              "keyTakeaway": "Consumes 6 ATP and 6 NADPH per 3 CO2 fixed."
+            },
+            {
+              "detail": "Remaining 5 G3P molecules are rearranged using ATP to regenerate 3 RuBP acceptors.",
+              "heading": "Regeneration of RuBP",
+              "id": "0dc10acf-0f35-486a-a5a4-87c4be84eb0e",
+              "important": false,
+              "keyTakeaway": "Requires 3 additional ATP per turn of three CO2 molecules."
+            }
+          ],
+          "title": "Calvin Cycle"
+        },
+        {
+          "color": "#10B981",
+          "id": "branch-4",
+          "overview": "Environmental variables and evolutionary pathways governing photosynthetic efficiency.",
+          "points": [
+            {
+              "detail": "Rate increases with light intensity and CO2 until enzymes saturate or heat denatures proteins.",
+              "heading": "Light, CO2 & Temperature",
+              "id": "29ead97c-0062-44e5-b57f-67cec0734b88",
+              "important": true,
+              "keyTakeaway": "Blackman's law: the scarcest factor caps the overall rate."
+            },
+            {
+              "detail": "Spatial (C4) or temporal (CAM) CO2 concentration mechanisms minimize wasteful photorespiration.",
+              "heading": "C4 & CAM Pathways",
+              "id": "aca2f824-4d77-4e64-9710-ed244bbc4478",
+              "important": false,
+              "keyTakeaway": "Crucial adaptations for hot, arid environments."
+            }
+          ],
+          "title": "Limiting Factors & Adaptations"
+        }
+      ],
+      "subject": "Biology",
+      "title": "Photosynthesis — Revision Notes",
+      "updatedAt": "2026-12-11T15:50:15.637223+00:00"
+    },
+    "provider": "mock",
+    "createdAt": "2026-12-11T15:50:15.686802+00:00",
+    "updatedAt": "2026-12-11T15:50:15.686802+00:00"
+  },
+  {
+    "id": "a435f7a7-2f1a-4314-a6dc-113e9891d1ef",
+    "title": "Neural Networks",
+    "topic": "Neural Networks",
+    "subject": "Computer Science",
+    "difficulty": "Intermediate",
+    "summary": "Neural networks are computational models inspired by biological brains that learn hierarchical representations from data using weighted connections and optimization.",
+    "nodes": [
+      {
+        "id": "root",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "type": "mindMapNode",
+        "measured": {
+          "width": 210,
+          "height": 105
+        },
+        "selected": false,
+        "data": {
+          "collapsed": false,
+          "color": "#8B5CF6",
+          "difficulty": "Intermediate",
+          "example": "Explore the surrounding branches to dive into every dimension of Neural Networks.",
+          "explanation": "Neural networks are computational models inspired by biological brains that learn hierarchical representations from data using weighted connections and optimization.",
+          "glow": "rgba(139, 92, 246, 0.45)",
+          "keyPoint": "Central topic for Computer Science (Intermediate level).",
+          "label": "Neural Networks",
+          "level": 0,
+          "parentId": null,
+          "subject": "Computer Science",
+          "summary": "Neural networks are computational models inspired by biological brains that learn hierarchical representations from data using weighted connections and optimization."
+        }
+      },
+      {
+        "id": "branch-1",
+        "position": {
+          "x": 0,
+          "y": -340
+        },
+        "type": "mindMapNode",
+        "measured": {
+          "width": 188,
+          "height": 64
+        },
+        "data": {
+          "branchIndex": 0,
+          "collapsed": false,
+          "color": "#8B5CF6",
+          "example": "Click any sub-node under 'Core Architecture' for worked examples.",
+          "explanation": "Layers of interconnected artificial neurons transform raw inputs into predictions.",
+          "glow": "rgba(139, 92, 246, 0.35)",
+          "keyPoint": "Layers of interconnected artificial neurons transform raw inputs into predictions.",
+          "label": "Core Architecture",
+          "level": 1,
+          "parentId": "root",
+          "summary": "Layers of interconnected artificial neurons transform raw inputs into predictions."
+        }
+      },
+      {
+        "id": "branch-1-leaf-1",
+        "position": {
+          "x": -110,
+          "y": -587
+        },
+        "type": "mindMapNode",
+        "measured": {
+          "width": 175,
+          "height": 61
+        },
+        "data": {
+          "branchIndex": 0,
+          "collapsed": false,
+          "color": "#8B5CF6",
+          "example": "Predicting pass/fail from study hours and attendance using learned weights w1 and w2.",
+          "explanation": "A perceptron computes a weighted sum of inputs plus a bias term before passing the result through an activation function.",
+          "glow": "rgba(139, 92, 246, 0.35)",
+          "keyPoint": "Weights control feature importance; bias shifts the decision boundary.",
+          "label": "Perceptron & Weights",
+          "level": 2,
+          "parentId": "branch-1",
+          "summary": "A perceptron computes a weighted sum of inputs plus a bias term before passing the result through an activation function."
+        }
+      },
+      {
+        "id": "branch-1-leaf-2",
+        "position": {
+          "x": 0,
+          "y": -610
+        },
+        "type": "mindMapNode",
+        "measured": {
+          "width": 175,
+          "height": 61
+        },
+        "data": {
+          "branchIndex": 0,
+          "collapsed": false,
+          "color": "#8B5CF6",
+          "example": "ReLU outputs max(0, x), preventing vanishing gradients in deep hidden layers.",
+          "explanation": "Non-linear functions like ReLU, Sigmoid, and GELU enable networks to model complex non-linear patterns.",
+          "glow": "rgba(139, 92, 246, 0.35)",
+          "keyPoint": "Without non-linear activations, any deep network collapses into a single linear layer.",
+          "label": "Activation Functions",
+          "level": 2,
+          "parentId": "branch-1",
+          "summary": "Non-linear functions like ReLU, Sigmoid, and GELU enable networks to model complex non-linear patterns."
+        }
+      },
+      {
+        "id": "branch-1-leaf-3",
+        "position": {
+          "x": 110,
+          "y": -587
+        },
+        "type": "mindMapNode",
+        "measured": {
+          "width": 175,
+          "height": 61
+        },
+        "data": {
+          "branchIndex": 0,
+          "collapsed": false,
+          "color": "#8B5CF6",
+          "example": "In vision, early layers detect edges while deeper layers recognize faces or objects.",
+          "explanation": "Stacked intermediate layers extract progressively higher-level abstractions from raw input features.",
+          "glow": "rgba(139, 92, 246, 0.35)",
+          "keyPoint": "Depth increases representational efficiency for hierarchical data.",
+          "label": "Hidden Layers & Depth",
+          "level": 2,
+          "parentId": "branch-1",
+          "summary": "Stacked intermediate layers extract progressively higher-level abstractions from raw input features."
+        }
+      },
+      {
+        "id": "branch-2",
+        "position": {
+          "x": 340,
+          "y": 0
+        },
+        "type": "mindMapNode",
+        "measured": {
+          "width": 223,
+          "height": 64
+        },
+        "selected": false,
+        "data": {
+          "branchIndex": 1,
+          "collapsed": false,
+          "color": "#06B6D4",
+          "example": "Click any sub-node under 'Training & Optimization' for worked examples.",
+          "explanation": "Iterative parameter updates minimize prediction error on training examples.",
+          "glow": "rgba(6, 182, 212, 0.35)",
+          "keyPoint": "Iterative parameter updates minimize prediction error on training examples.",
+          "label": "Training & Optimization",
+          "level": 1,
+          "parentId": "root",
+          "summary": "Iterative parameter updates minimize prediction error on training examples."
+        }
+      },
+      {
+        "id": "branch-2-leaf-1",
+        "position": {
+          "x": 587,
+          "y": -110
+        },
+        "type": "mindMapNode",
+        "measured": {
+          "width": 175,
+          "height": 61
+        },
+        "data": {
+          "branchIndex": 1,
+          "collapsed": false,
+          "color": "#06B6D4",
+          "example": "Binary Cross-Entropy heavily penalizes confident wrong probabilities.",
+          "explanation": "Quantify the discrepancy between predicted outputs and ground-truth labels (e.g., Cross-Entropy or MSE).",
+          "glow": "rgba(6, 182, 212, 0.35)",
+          "keyPoint": "Choosing the right loss aligns optimization with the task objective.",
+          "label": "Loss Functions",
+          "level": 2,
+          "parentId": "branch-2",
+          "summary": "Quantify the discrepancy between predicted outputs and ground-truth labels (e.g., Cross-Entropy or MSE)."
+        }
+      },
+      {
+        "id": "branch-2-leaf-2",
+        "position": {
+          "x": 610,
+          "y": 0
+        },
+        "type": "mindMapNode",
+        "measured": {
+          "width": 175,
+          "height": 61
+        },
+        "data": {
+          "branchIndex": 1,
+          "collapsed": false,
+          "color": "#06B6D4",
+          "example": "Automatic differentiation frameworks like PyTorch track operations in a computation graph.",
+          "explanation": "Applies the chain rule of calculus backward from the loss to compute exact gradients for every weight.",
+          "glow": "rgba(6, 182, 212, 0.35)",
+          "keyPoint": "Backpropagation makes training multi-layer networks computationally tractable.",
+          "label": "Backpropagation",
+          "level": 2,
+          "parentId": "branch-2",
+          "summary": "Applies the chain rule of calculus backward from the loss to compute exact gradients for every weight."
+        }
+      },
+      {
+        "id": "branch-2-leaf-3",
+        "position": {
+          "x": 587,
+          "y": 110
+        },
+        "type": "mindMapNode",
+        "measured": {
+          "width": 183,
+          "height": 61
+        },
+        "data": {
+          "branchIndex": 1,
+          "collapsed": false,
+          "color": "#06B6D4",
+          "example": "Using learning rate 3e-4 with AdamW for stable Transformer fine-tuning.",
+          "explanation": "Optimizers step parameters opposite the gradient; Adam adapts learning rates per parameter using momentum.",
+          "glow": "rgba(6, 182, 212, 0.35)",
+          "keyPoint": "Learning rate scheduling prevents overshooting minima late in training.",
+          "label": "Gradient Descent & Adam",
+          "level": 2,
+          "parentId": "branch-2",
+          "summary": "Optimizers step parameters opposite the gradient; Adam adapts learning rates per parameter using momentum."
+        }
+      },
+      {
+        "id": "branch-3",
+        "position": {
+          "x": 0,
+          "y": 340
+        },
+        "type": "mindMapNode",
+        "measured": {
+          "width": 175,
+          "height": 64
+        },
+        "data": {
+          "branchIndex": 2,
+          "collapsed": false,
+          "color": "#D946EF",
+          "example": "Click any sub-node under 'Regularization' for worked examples.",
+          "explanation": "Techniques that prevent overfitting so models generalize to unseen test data.",
+          "glow": "rgba(217, 70, 239, 0.35)",
+          "keyPoint": "Techniques that prevent overfitting so models generalize to unseen test data.",
+          "label": "Regularization",
+          "level": 1,
+          "parentId": "root",
+          "summary": "Techniques that prevent overfitting so models generalize to unseen test data."
+        }
+      },
+      {
+        "id": "branch-3-leaf-1",
+        "position": {
+          "x": 110,
+          "y": 587
+        },
+        "type": "mindMapNode",
+        "measured": {
+          "width": 175,
+          "height": 61
+        },
+        "data": {
+          "branchIndex": 2,
+          "collapsed": false,
+          "color": "#D946EF",
+          "example": "Applying 0.2 dropout between dense classification layers.",
+          "explanation": "Randomly zeroes a fraction of neuron activations during training to prevent co-adaptation.",
+          "glow": "rgba(217, 70, 239, 0.35)",
+          "keyPoint": "Acts like training an implicit ensemble of sub-networks.",
+          "label": "Dropout",
+          "level": 2,
+          "parentId": "branch-3",
+          "summary": "Randomly zeroes a fraction of neuron activations during training to prevent co-adaptation."
+        }
+      },
+      {
+        "id": "branch-3-leaf-2",
+        "position": {
+          "x": 0,
+          "y": 610
+        },
+        "type": "mindMapNode",
+        "measured": {
+          "width": 175,
+          "height": 61
+        },
+        "data": {
+          "branchIndex": 2,
+          "collapsed": false,
+          "color": "#D946EF",
+          "example": "LayerNorm is standard inside Transformer attention and MLP blocks.",
+          "explanation": "Normalizes intermediate activations to stabilize gradient flow and accelerate convergence.",
+          "glow": "rgba(217, 70, 239, 0.35)",
+          "keyPoint": "Reduces internal covariate shift and sensitivity to initialization.",
+          "label": "Batch & Layer Norm",
+          "level": 2,
+          "parentId": "branch-3",
+          "summary": "Normalizes intermediate activations to stabilize gradient flow and accelerate convergence."
+        }
+      },
+      {
+        "id": "branch-3-leaf-3",
+        "position": {
+          "x": -110,
+          "y": 587
+        },
+        "type": "mindMapNode",
+        "measured": {
+          "width": 213,
+          "height": 61
+        },
+        "data": {
+          "branchIndex": 2,
+          "collapsed": false,
+          "color": "#D946EF",
+          "example": "Monitoring validation accuracy every epoch and saving the best checkpoint.",
+          "explanation": "Penalizes large weights (L2 penalty) and halts training when validation loss stops improving.",
+          "glow": "rgba(217, 70, 239, 0.35)",
+          "keyPoint": "Always evaluate generalization on a held-out validation split.",
+          "label": "Weight Decay & Early Stopping",
+          "level": 2,
+          "parentId": "branch-3",
+          "summary": "Penalizes large weights (L2 penalty) and halts training when validation loss stops improving."
+        }
+      },
+      {
+        "id": "branch-4",
+        "position": {
+          "x": -340,
+          "y": 0
+        },
+        "type": "mindMapNode",
+        "measured": {
+          "width": 215,
+          "height": 64
+        },
+        "data": {
+          "branchIndex": 3,
+          "collapsed": false,
+          "color": "#10B981",
+          "example": "Click any sub-node under 'Modern Architectures' for worked examples.",
+          "explanation": "Specialized network topologies tailored to images, sequences, and multimodal reasoning.",
+          "glow": "rgba(16, 185, 129, 0.35)",
+          "keyPoint": "Specialized network topologies tailored to images, sequences, and multimodal reasoning.",
+          "label": "Modern Architectures",
+          "level": 1,
+          "parentId": "root",
+          "summary": "Specialized network topologies tailored to images, sequences, and multimodal reasoning."
+        }
+      },
+      {
+        "id": "branch-4-leaf-1",
+        "position": {
+          "x": -587,
+          "y": 110
+        },
+        "type": "mindMapNode",
+        "measured": {
+          "width": 175,
+          "height": 61
+        },
+        "data": {
+          "branchIndex": 3,
+          "collapsed": false,
+          "color": "#10B981",
+          "example": "ResNet uses residual skip connections to train 50+ convolutional layers.",
+          "explanation": "Convolutional filters share weights across spatial locations to capture local patterns efficiently.",
+          "glow": "rgba(16, 185, 129, 0.35)",
+          "keyPoint": "Translation equivariance and parameter sharing make CNNs ideal for vision.",
+          "label": "CNNs for Spatial Data",
+          "level": 2,
+          "parentId": "branch-4",
+          "summary": "Convolutional filters share weights across spatial locations to capture local patterns efficiently."
+        }
+      },
+      {
+        "id": "branch-4-leaf-2",
+        "position": {
+          "x": -610,
+          "y": 0
+        },
+        "type": "mindMapNode",
+        "measured": {
+          "width": 177,
+          "height": 61
+        },
+        "selected": true,
+        "data": {
+          "branchIndex": 3,
+          "collapsed": false,
+          "color": "#10B981",
+          "example": "Large Language Models predict next tokens using multi-head causal self-attention.",
+          "explanation": "Self-attention computes dynamic pairwise relationships across all tokens in parallel.",
+          "glow": "rgba(16, 185, 129, 0.35)",
+          "keyPoint": "Replaced sequential RNN bottlenecks with parallelizable global context.",
+          "label": "Transformers & Attention",
+          "level": 2,
+          "parentId": "branch-4",
+          "summary": "Self-attention computes dynamic pairwise relationships across all tokens in parallel."
+        }
+      },
+      {
+        "id": "branch-4-leaf-3",
+        "position": {
+          "x": -587,
+          "y": -110
+        },
+        "type": "mindMapNode",
+        "measured": {
+          "width": 183,
+          "height": 61
+        },
+        "data": {
+          "branchIndex": 3,
+          "collapsed": false,
+          "color": "#10B981",
+          "example": "Latent diffusion models generate high-resolution images from text prompts.",
+          "explanation": "Generative models learn latent representations or iterative denoising to synthesize new samples.",
+          "glow": "rgba(16, 185, 129, 0.35)",
+          "keyPoint": "Generative modeling learns the underlying probability distribution of data.",
+          "label": "Autoencoders & Diffusion",
+          "level": 2,
+          "parentId": "branch-4",
+          "summary": "Generative models learn latent representations or iterative denoising to synthesize new samples."
+        }
+      }
+    ],
+    "edges": [
+      {
+        "animated": false,
+        "data": {
+          "color": "#8B5CF6"
+        },
+        "id": "e-root-branch-1",
+        "source": "root",
+        "style": {
+          "stroke": "#8B5CF6",
+          "strokeWidth": 2.4
+        },
+        "target": "branch-1",
+        "type": "smoothstep"
+      },
+      {
+        "animated": false,
+        "data": {
+          "color": "#8B5CF6"
+        },
+        "id": "e-branch-1-branch-1-leaf-1",
+        "source": "branch-1",
+        "style": {
+          "stroke": "#8B5CF6",
+          "strokeOpacity": 0.78,
+          "strokeWidth": 1.75
+        },
+        "target": "branch-1-leaf-1",
+        "type": "smoothstep"
+      },
+      {
+        "animated": false,
+        "data": {
+          "color": "#8B5CF6"
+        },
+        "id": "e-branch-1-branch-1-leaf-2",
+        "source": "branch-1",
+        "style": {
+          "stroke": "#8B5CF6",
+          "strokeOpacity": 0.78,
+          "strokeWidth": 1.75
+        },
+        "target": "branch-1-leaf-2",
+        "type": "smoothstep"
+      },
+      {
+        "animated": false,
+        "data": {
+          "color": "#8B5CF6"
+        },
+        "id": "e-branch-1-branch-1-leaf-3",
+        "source": "branch-1",
+        "style": {
+          "stroke": "#8B5CF6",
+          "strokeOpacity": 0.78,
+          "strokeWidth": 1.75
+        },
+        "target": "branch-1-leaf-3",
+        "type": "smoothstep"
+      },
+      {
+        "animated": false,
+        "data": {
+          "color": "#06B6D4"
+        },
+        "id": "e-root-branch-2",
+        "source": "root",
+        "style": {
+          "stroke": "#06B6D4",
+          "strokeWidth": 2.4
+        },
+        "target": "branch-2",
+        "type": "smoothstep"
+      },
+      {
+        "animated": false,
+        "data": {
+          "color": "#06B6D4"
+        },
+        "id": "e-branch-2-branch-2-leaf-1",
+        "source": "branch-2",
+        "style": {
+          "stroke": "#06B6D4",
+          "strokeOpacity": 0.78,
+          "strokeWidth": 1.75
+        },
+        "target": "branch-2-leaf-1",
+        "type": "smoothstep"
+      },
+      {
+        "animated": false,
+        "data": {
+          "color": "#06B6D4"
+        },
+        "id": "e-branch-2-branch-2-leaf-2",
+        "source": "branch-2",
+        "style": {
+          "stroke": "#06B6D4",
+          "strokeOpacity": 0.78,
+          "strokeWidth": 1.75
+        },
+        "target": "branch-2-leaf-2",
+        "type": "smoothstep"
+      },
+      {
+        "animated": false,
+        "data": {
+          "color": "#06B6D4"
+        },
+        "id": "e-branch-2-branch-2-leaf-3",
+        "source": "branch-2",
+        "style": {
+          "stroke": "#06B6D4",
+          "strokeOpacity": 0.78,
+          "strokeWidth": 1.75
+        },
+        "target": "branch-2-leaf-3",
+        "type": "smoothstep"
+      },
+      {
+        "animated": false,
+        "data": {
+          "color": "#D946EF"
+        },
+        "id": "e-root-branch-3",
+        "source": "root",
+        "style": {
+          "stroke": "#D946EF",
+          "strokeWidth": 2.4
+        },
+        "target": "branch-3",
+        "type": "smoothstep"
+      },
+      {
+        "animated": false,
+        "data": {
+          "color": "#D946EF"
+        },
+        "id": "e-branch-3-branch-3-leaf-1",
+        "source": "branch-3",
+        "style": {
+          "stroke": "#D946EF",
+          "strokeOpacity": 0.78,
+          "strokeWidth": 1.75
+        },
+        "target": "branch-3-leaf-1",
+        "type": "smoothstep"
+      },
+      {
+        "animated": false,
+        "data": {
+          "color": "#D946EF"
+        },
+        "id": "e-branch-3-branch-3-leaf-2",
+        "source": "branch-3",
+        "style": {
+          "stroke": "#D946EF",
+          "strokeOpacity": 0.78,
+          "strokeWidth": 1.75
+        },
+        "target": "branch-3-leaf-2",
+        "type": "smoothstep"
+      },
+      {
+        "animated": false,
+        "data": {
+          "color": "#D946EF"
+        },
+        "id": "e-branch-3-branch-3-leaf-3",
+        "source": "branch-3",
+        "style": {
+          "stroke": "#D946EF",
+          "strokeOpacity": 0.78,
+          "strokeWidth": 1.75
+        },
+        "target": "branch-3-leaf-3",
+        "type": "smoothstep"
+      },
+      {
+        "animated": false,
+        "data": {
+          "color": "#10B981"
+        },
+        "id": "e-root-branch-4",
+        "source": "root",
+        "style": {
+          "stroke": "#10B981",
+          "strokeWidth": 2.4
+        },
+        "target": "branch-4",
+        "type": "smoothstep"
+      },
+      {
+        "animated": false,
+        "data": {
+          "color": "#10B981"
+        },
+        "id": "e-branch-4-branch-4-leaf-1",
+        "source": "branch-4",
+        "style": {
+          "stroke": "#10B981",
+          "strokeOpacity": 0.78,
+          "strokeWidth": 1.75
+        },
+        "target": "branch-4-leaf-1",
+        "type": "smoothstep"
+      },
+      {
+        "animated": false,
+        "data": {
+          "color": "#10B981"
+        },
+        "id": "e-branch-4-branch-4-leaf-2",
+        "source": "branch-4",
+        "style": {
+          "stroke": "#10B981",
+          "strokeOpacity": 0.78,
+          "strokeWidth": 1.75
+        },
+        "target": "branch-4-leaf-2",
+        "type": "smoothstep"
+      },
+      {
+        "animated": false,
+        "data": {
+          "color": "#10B981"
+        },
+        "id": "e-branch-4-branch-4-leaf-3",
+        "source": "branch-4",
+        "style": {
+          "stroke": "#10B981",
+          "strokeOpacity": 0.78,
+          "strokeWidth": 1.75
+        },
+        "target": "branch-4-leaf-3",
+        "type": "smoothstep"
+      }
+    ],
+    "notes": {
+      "difficulty": "Intermediate",
+      "overview": "Neural networks are computational models inspired by biological brains that learn hierarchical representations from data using weighted connections and optimization.",
+      "quickChecklist": [
+        "Can you explain Neural Networks clearly in 60 seconds?",
+        "Can you trace how each main branch connects to the central idea?",
+        "Have you reviewed the highlighted key takeaways and worked examples?"
+      ],
+      "sections": [
+        {
+          "color": "#8B5CF6",
+          "id": "branch-1",
+          "overview": "Layers of interconnected artificial neurons transform raw inputs into predictions.",
+          "points": [
+            {
+              "detail": "A perceptron computes a weighted sum of inputs plus a bias term before passing the result through an activation function.",
+              "heading": "Perceptron & Weights",
+              "id": "a29cfc54-7d28-4b39-a45a-7e0a54557eb5",
+              "important": true,
+              "keyTakeaway": "Weights control feature importance; bias shifts the decision boundary."
+            },
+            {
+              "detail": "Non-linear functions like ReLU, Sigmoid, and GELU enable networks to model complex non-linear patterns.",
+              "heading": "Activation Functions",
+              "id": "74f3e476-0f79-4dbd-9bed-be096b801b67",
+              "important": false,
+              "keyTakeaway": "Without non-linear activations, any deep network collapses into a single linear layer."
+            },
+            {
+              "detail": "Stacked intermediate layers extract progressively higher-level abstractions from raw input features.",
+              "heading": "Hidden Layers & Depth",
+              "id": "b7493804-bf3f-4dce-8bd3-46c6c660bee4",
+              "important": false,
+              "keyTakeaway": "Depth increases representational efficiency for hierarchical data."
+            }
+          ],
+          "title": "Core Architecture"
+        },
+        {
+          "color": "#06B6D4",
+          "id": "branch-2",
+          "overview": "Iterative parameter updates minimize prediction error on training examples.",
+          "points": [
+            {
+              "detail": "Quantify the discrepancy between predicted outputs and ground-truth labels (e.g., Cross-Entropy or MSE).",
+              "heading": "Loss Functions",
+              "id": "e47785e1-c0ba-4564-b23f-13c0587e661c",
+              "important": true,
+              "keyTakeaway": "Choosing the right loss aligns optimization with the task objective."
+            },
+            {
+              "detail": "Applies the chain rule of calculus backward from the loss to compute exact gradients for every weight.",
+              "heading": "Backpropagation",
+              "id": "5d36e883-57e6-4ba9-b40e-3bc91b15f42c",
+              "important": false,
+              "keyTakeaway": "Backpropagation makes training multi-layer networks computationally tractable."
+            },
+            {
+              "detail": "Optimizers step parameters opposite the gradient; Adam adapts learning rates per parameter using momentum.",
+              "heading": "Gradient Descent & Adam",
+              "id": "2e01d30b-6296-473a-bb80-7bfb3febc7dd",
+              "important": false,
+              "keyTakeaway": "Learning rate scheduling prevents overshooting minima late in training."
+            }
+          ],
+          "title": "Training & Optimization"
+        },
+        {
+          "color": "#D946EF",
+          "id": "branch-3",
+          "overview": "Techniques that prevent overfitting so models generalize to unseen test data.",
+          "points": [
+            {
+              "detail": "Randomly zeroes a fraction of neuron activations during training to prevent co-adaptation.",
+              "heading": "Dropout",
+              "id": "db4036af-7315-420d-9e2a-fe9c02263d0f",
+              "important": true,
+              "keyTakeaway": "Acts like training an implicit ensemble of sub-networks."
+            },
+            {
+              "detail": "Normalizes intermediate activations to stabilize gradient flow and accelerate convergence.",
+              "heading": "Batch & Layer Norm",
+              "id": "ce37bc7c-948d-4b32-a93a-500d635a0b6c",
+              "important": false,
+              "keyTakeaway": "Reduces internal covariate shift and sensitivity to initialization."
+            },
+            {
+              "detail": "Penalizes large weights (L2 penalty) and halts training when validation loss stops improving.",
+              "heading": "Weight Decay & Early Stopping",
+              "id": "90250cd0-89b5-4d54-821b-82eaac95678d",
+              "important": false,
+              "keyTakeaway": "Always evaluate generalization on a held-out validation split."
+            }
+          ],
+          "title": "Regularization"
+        },
+        {
+          "color": "#10B981",
+          "id": "branch-4",
+          "overview": "Specialized network topologies tailored to images, sequences, and multimodal reasoning.",
+          "points": [
+            {
+              "detail": "Convolutional filters share weights across spatial locations to capture local patterns efficiently.",
+              "heading": "CNNs for Spatial Data",
+              "id": "578f7bf2-d3c6-4e37-b149-15a7af939d1a",
+              "important": true,
+              "keyTakeaway": "Translation equivariance and parameter sharing make CNNs ideal for vision."
+            },
+            {
+              "detail": "Self-attention computes dynamic pairwise relationships across all tokens in parallel.",
+              "heading": "Transformers & Attention",
+              "id": "a6383c16-61c5-49df-aa2f-53f7ea36d49d",
+              "important": false,
+              "keyTakeaway": "Replaced sequential RNN bottlenecks with parallelizable global context."
+            },
+            {
+              "detail": "Generative models learn latent representations or iterative denoising to synthesize new samples.",
+              "heading": "Autoencoders & Diffusion",
+              "id": "c3f233a1-5520-4c5b-a020-1fee686b486d",
+              "important": false,
+              "keyTakeaway": "Generative modeling learns the underlying probability distribution of data."
+            }
+          ],
+          "title": "Modern Architectures"
+        }
+      ],
+      "subject": "Computer Science",
+      "title": "Neural Networks — Revision Notes",
+      "updatedAt": "2026-12-11T15:43:46.005870+00:00"
+    },
+    "provider": "mock",
+    "createdAt": "2026-12-11T15:43:46.075710+00:00",
+    "updatedAt": "2026-12-11T15:46:15.161005+00:00"
+  }
+]

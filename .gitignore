@@ -1,0 +1,18 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+*.db
+.pytest_cache/
+node_modules/
+.DS_Store
+
+# Build and test artifacts
+.pytest_cache/
+frontend/dist/
+
+
+.aws-sam/

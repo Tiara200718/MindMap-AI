@@ -1,0 +1,11 @@
+# Example AWS SAM CLI configuration (copy to samconfig.toml only when ready to deploy)
+version = 0.1
+
+[default.deploy.parameters]
+stack_name = "mindmap-ai-dev"
+resolve_s3 = true
+s3_prefix = "mindmap-ai-dev"
+region = "us-east-1"
+confirm_changeset = true
+capabilities = "CAPABILITY_IAM"
+parameter_overrides = "EnvironmentName=dev EnableBedrockCalls=false"
